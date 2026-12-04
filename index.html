@@ -1,25 +1,52 @@
 <!DOCTYPE html>
 <html lang="it">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Sito ufficiale di Massimo Liuzzi — sviluppatore indipendente di applicazioni mobile e progetti software. Scopri Locksmith Heist, Taskly, informativa sulla privacy e app-ads.txt.">
   <title>Massimo Liuzzi — Developer Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
   <style>
     :root {
-      /* 60% Dominante */
-      --bg-page: #F8FAFC;
-      /* 30% Secondario */
-      --bg-card: #FFFFFF;
-      --border-subtle: #E2E8F0;
+      --bg-page: #F2F5FA;
+      --bg-shell: #FFFFFF;
+      --bg-panel: #F8FAFC;
+      --bg-tile: #FFFFFF;
+
+      --border-outer: #DCE3EE;
+      --border-inner: #E2E8F0;
+      --border-hover: #CBD5E1;
+
       --text-primary: #0F172A;
       --text-secondary: #475569;
-      /* 10% Accento */
-      --accent-blue: #1D4ED8;
-      --accent-blue-hover: #1E40AF;
+      --text-muted: #64748B;
+
+      --accent-blue: #2563EB;
+      --accent-indigo: #4F46E5;
+      --accent-teal: #0E7C66;
+      --accent-violet: #6D28D9;
+
       --status-bg: #ECFDF5;
       --status-text: #047857;
       --status-border: #A7F3D0;
-      --code-bg: #F1F5F9;
+      --status-dot: #10B981;
+
+      --shadow-shell:
+        0 1px 2px rgba(15, 23, 42, 0.04),
+        0 20px 50px -16px rgba(15, 23, 42, 0.12);
+      --shadow-soft: 0 4px 14px -4px rgba(15, 23, 42, 0.08);
+      --shadow-icon: 0 10px 24px -8px rgba(15, 23, 42, 0.25);
+
+      --radius-shell: 28px;
+      --radius-panel: 20px;
+      --radius-title: 18px;
+      --radius-pill: 10px;
     }
 
     * {
@@ -29,175 +56,541 @@
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: var(--bg-page);
+      background-image:
+        radial-gradient(ellipse 65% 55% at 12% 10%, rgba(109, 40, 217, 0.08), transparent),
+        radial-gradient(ellipse 60% 50% at 88% 85%, rgba(14, 124, 102, 0.09), transparent),
+        radial-gradient(rgba(148, 163, 184, 0.28) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 24px 24px;
+      background-attachment: fixed;
       color: var(--text-primary);
-      line-height: 1.6;
+      line-height: 1.65;
       min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15vh 15vw;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Outer bento shell matching wireframe (70vw x 70vh -> 15% margin on all sides) */
+    .bento-shell {
+      width: 100%;
+      max-width: none;
+      min-height: 70vh;
+      background-color: var(--bg-shell);
+      border: 1.5px solid var(--border-outer);
+      border-radius: var(--radius-shell);
+      padding: clamp(18px, 1.8vw, 28px);
+      box-shadow: var(--shadow-shell);
+      display: grid;
+      grid-template-columns: minmax(0, 1.48fr) minmax(275px, 1fr);
+      gap: clamp(18px, 1.8vw, 28px);
+      animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Left column */
+    .left-pane {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    /* Top-left title box ("massimo liuzzi") */
+    .title-box {
+      background: linear-gradient(135deg, #F8FAFC 0%, #FFFFFF 100%);
+      border: 1.5px solid var(--border-inner);
+      border-radius: var(--radius-title);
+      padding: 18px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .identity {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #1E293B 0%, #334155 100%);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 0.98rem;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 6px 14px -4px rgba(15, 23, 42, 0.35);
+    }
+
+    .title-box h1 {
+      font-size: clamp(1.45rem, 2vw, 2.05rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--text-primary);
+      line-height: 1.15;
+    }
+
+    .title-sub {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background-color: var(--status-bg);
+      color: var(--status-text);
+      border: 1px solid var(--status-border);
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+
+    .status-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--status-dot);
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.22);
+    }
+
+    /* Middle expository text ("testo espositivo") */
+    .intro-body {
+      padding: 4px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      flex: 1;
+      justify-content: center;
+    }
+
+    .intro-lead {
+      font-size: clamp(1.15rem, 1.45vw, 1.42rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      line-height: 1.45;
+    }
+
+    .intro-body p {
+      font-size: clamp(0.95rem, 1.05vw, 1.08rem);
+      color: var(--text-secondary);
+      line-height: 1.72;
+      max-width: 62ch;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--text-primary);
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border-inner);
+      border-radius: var(--radius-pill);
+      padding: 8px 14px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
+    }
+
+    .contact-link:hover {
+      background-color: #EEF2FF;
+      border-color: #C7D2FE;
+      color: var(--accent-indigo);
+      transform: translateY(-1px);
+    }
+
+    .contact-email {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Bottom-left legal links ("privacy" & "app-ads.txt") */
+    .legal-bar {
+      padding: 14px 10px 4px;
+      border-top: 1px solid var(--border-inner);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .legal-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .legal-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-inner);
+      background-color: var(--bg-panel);
+      color: var(--text-primary);
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.15s ease;
+    }
+
+    .legal-btn:hover {
+      background-color: var(--text-primary);
+      border-color: var(--text-primary);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
+    .legal-btn.mono {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.8rem;
+    }
+
+    .copyright {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* Right panel ("i miei progetti") */
+    .projects-panel {
+      background: linear-gradient(180deg, #F8FAFC 0%, #F1F5F9 100%);
+      border: 1.5px solid var(--border-inner);
+      border-radius: var(--radius-panel);
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .projects-heading {
+      font-size: clamp(1.15rem, 1.35vw, 1.35rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      text-align: center;
+    }
+
+    .projects-list {
+      width: 100%;
+      flex: 1;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 24px;
+      gap: clamp(18px, 2vh, 28px);
     }
 
-    .container {
+    .project-tile {
       width: 100%;
-      max-width: 680px;
+      max-width: 256px;
+      background-color: var(--bg-tile);
+      border: 1px solid var(--border-inner);
+      border-radius: 22px;
+      padding: 20px 18px 16px;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 12px;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s ease, border-color 0.22s ease;
     }
 
-    header {
-      margin-bottom: 24px;
+    .project-icon-wrap {
+      width: clamp(96px, 8.2vw, 128px);
+      height: clamp(96px, 8.2vw, 128px);
+      border-radius: 22%;
+      overflow: hidden;
+      box-shadow: var(--shadow-icon);
+      transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s ease;
+      background-color: #FFFFFF;
+      flex-shrink: 0;
     }
 
-    .badge {
-      display: inline-block;
-      background-color: var(--status-bg);
-      color: var(--status-text);
-      border: 1px solid var(--status-border);
-      font-size: 0.75rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      padding: 4px 10px;
-      border-radius: 4px;
-      margin-bottom: 12px;
+    .project-icon-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
-    h1 {
-      font-size: 2rem;
+    .project-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .project-name {
+      font-size: 0.98rem;
       font-weight: 700;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.015em;
       color: var(--text-primary);
-      margin-bottom: 8px;
     }
 
-    .subtitle {
-      font-size: 1rem;
-      color: var(--text-secondary);
-    }
-
-    .card {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 24px;
-      margin-bottom: 16px;
-    }
-
-    .card h2 {
-      font-size: 1.1rem;
+    .project-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.74rem;
       font-weight: 600;
-      margin-bottom: 8px;
-      color: var(--text-primary);
+      color: var(--text-muted);
     }
 
-    .card p {
-      font-size: 0.95rem;
-      color: var(--text-secondary);
-      margin-bottom: 16px;
+    /* Active link state (Taskly) */
+    .project-tile.is-active:hover {
+      transform: translateY(-4px);
+      border-color: rgba(14, 124, 102, 0.45);
+      box-shadow: 0 14px 30px -10px rgba(14, 124, 102, 0.24);
     }
 
-    .code-box {
-      background-color: var(--code-bg);
-      border: 1px solid var(--border-subtle);
-      border-radius: 6px;
-      padding: 14px 16px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.85rem;
-      color: var(--text-primary);
-      overflow-x: auto;
-      white-space: nowrap;
-      margin-bottom: 16px;
+    .project-tile.is-active:hover .project-icon-wrap {
+      transform: scale(1.04);
+      box-shadow: 0 14px 28px -8px rgba(14, 124, 102, 0.35);
     }
 
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
+    .project-tile.is-active .project-tag {
+      color: var(--accent-teal);
     }
 
-    .btn {
-      display: inline-block;
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 600;
-      padding: 10px 18px;
-      border-radius: 6px;
-      transition: background-color 0.15s ease, border-color 0.15s ease;
+    .project-tile.is-active:hover .arrow-icon {
+      transform: translate(2px, -2px);
     }
 
-    .btn-primary {
-      background-color: var(--accent-blue);
-      color: #FFFFFF;
-      border: 1px solid var(--accent-blue);
+    .arrow-icon {
+      transition: transform 0.18s ease;
     }
 
-    .btn-primary:hover {
-      background-color: var(--accent-blue-hover);
-      border-color: var(--accent-blue-hover);
+    /* Placeholder state (Locksmith Heist — nessun link attivo) */
+    .project-tile.is-placeholder {
+      cursor: default;
+      border-style: dashed;
+      border-color: #CBD5E1;
     }
 
-    .btn-secondary {
-      background-color: var(--bg-card);
-      color: var(--text-primary);
-      border: 1px solid var(--border-subtle);
+    .project-tile.is-placeholder .project-tag {
+      background-color: #F5F3FF;
+      color: var(--accent-violet);
+      border: 1px solid #DDD6FE;
+      border-radius: 999px;
+      padding: 2px 9px;
+      font-size: 0.7rem;
+      margin-top: 2px;
     }
 
-    .btn-secondary:hover {
-      background-color: var(--code-bg);
+    /* Focus styles */
+    a:focus-visible {
+      outline: 2px solid var(--accent-blue);
+      outline-offset: 3px;
     }
 
-    footer {
-      margin-top: 24px;
-      font-size: 0.85rem;
-      color: var(--text-secondary);
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
+    /* Responsive layout */
+    @media (max-width: 800px) {
+      body {
+        padding: 20px 14px;
+      }
+
+      .bento-shell {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: 14px;
+        border-radius: 22px;
+      }
+
+      .projects-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .project-tile {
+        flex: 1 1 180px;
+        max-width: 240px;
+      }
     }
 
-    footer a {
-      color: var(--accent-blue);
-      text-decoration: none;
+    @media (max-width: 480px) {
+      .title-box {
+        padding: 16px;
+      }
+
+      .title-box h1 {
+        font-size: 1.3rem;
+      }
+
+      .legal-bar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
     }
 
-    footer a:hover {
-      text-decoration: underline;
+    @media (prefers-reduced-motion: reduce) {
+
+      .bento-shell,
+      .project-tile,
+      .project-icon-wrap,
+      .legal-btn,
+      .contact-link,
+      .arrow-icon {
+        animation: none;
+        transition: none;
+      }
     }
   </style>
 </head>
+
 <body>
-  <main class="container">
-    <header>
-      <span class="badge">Verified Mobile Publisher</span>
-      <h1>Massimo Liuzzi</h1>
-      <p class="subtitle">Sito ufficiale dello sviluppatore per la distribuzione, la conformità pubblicitaria e la documentazione sulla privacy delle mie applicazioni mobile.</p>
-    </header>
+  <main class="bento-shell">
+    <!-- Colonna sinistra: intestazione, testo espositivo, link legali -->
+    <div class="left-pane">
+      <header class="title-box">
+        <div class="identity">
+          <div class="avatar" aria-hidden="true">ML</div>
+          <div>
+            <h1>Massimo Liuzzi</h1>
+            <p class="title-sub">Independent Mobile &amp; Software Developer</p>
+          </div>
+        </div>
+        <span class="status-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          Verified Publisher
+        </span>
+      </header>
 
-    <section class="card">
-      <h2>Authorized Sellers for Apps (app-ads.txt)</h2>
-      <p>Questo dominio ospita il file ufficiale <code>app-ads.txt</code> utilizzato dalle reti pubblicitarie per verificare l'autorizzazione alla vendita degli spazi pubblicitari nelle mie app.</p>
-      <div class="code-box">google.com, pub-8521912466531438, DIRECT, f08c47fec0942fa0</div>
-      <div class="actions">
-        <a href="./app-ads.txt" class="btn btn-primary">Apri app-ads.txt</a>
+      <section class="intro-body" aria-label="Presentazione">
+        <p class="intro-lead">Benvenuto nel mio portale ufficiale di sviluppo.</p>
+        <p>
+          Progetto e realizzo applicazioni e videogiochi mobile con attenzione a semplicità, cura grafica e prestazioni.
+          Da questo sito puoi esplorare i miei progetti attivi e accedere direttamente alla documentazione ufficiale
+          sulla privacy e alla verifica pubblicitaria richiesta dagli store.
+        </p>
+        <p>
+          Per assistenza tecnica, segnalazioni di bug o richieste relative ai dati personali puoi scrivermi in qualsiasi
+          momento via email.
+        </p>
+
+        <div class="contact-row">
+          <a href="mailto:massimoliuzzi2000@gmail.com" class="contact-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            Contattami
+          </a>
+          <span class="contact-email">massimoliuzzi2000@gmail.com</span>
+        </div>
+      </section>
+
+      <footer class="legal-bar">
+        <nav class="legal-links" aria-label="Documenti ufficiali">
+          <a href="./privacy-policy.txt" class="legal-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+            Privacy
+          </a>
+          <a href="./app-ads.txt" class="legal-btn mono">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+            </svg>
+            app-ads.txt
+          </a>
+        </nav>
+        <span class="copyright">© 2026 Massimo Liuzzi</span>
+      </footer>
+    </div>
+
+    <!-- Colonna destra: I miei progetti -->
+    <aside class="projects-panel" aria-labelledby="projects-heading">
+      <h2 id="projects-heading" class="projects-heading">I miei progetti</h2>
+
+      <div class="projects-list">
+        <!-- Placeholder per Locksmith Heist: sostituisci # con il link definitivo quando disponibile e cambia is-placeholder in is-active -->
+        <a class="project-tile is-placeholder" aria-disabled="true" title="Locksmith Heist — Link in arrivo">
+          <div class="project-icon-wrap">
+            <img src="./images4websites/icona-locksmithheist.png" alt="Icona di Locksmith Heist" width="104"
+              height="104">
+          </div>
+          <div class="project-meta">
+            <span class="project-name">Locksmith Heist</span>
+            <span class="project-tag">In arrivo</span>
+          </div>
+        </a>
+
+        <!-- Taskly -->
+        <a href="https://github.com/MassimoLz/Taskly_calendary" target="_blank" rel="noopener noreferrer"
+          class="project-tile is-active" title="Apri Taskly su GitHub">
+          <div class="project-icon-wrap">
+            <img src="./images4websites/taskly.svg" alt="Icona di Taskly" width="104" height="104">
+          </div>
+          <div class="project-meta">
+            <span class="project-name">Taskly</span>
+            <span class="project-tag">
+              GitHub
+              <svg class="arrow-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </span>
+          </div>
+        </a>
       </div>
-    </section>
-
-    <section class="card">
-      <h2>Supporto</h2>
-      <p>contattami direttamente per assistenza tecnica sulle app.</p>
-      <div class="actions">
-       
-        <a href="mailto:massimoliuzzi2000@gmail.com" class="btn btn-secondary">Contattami</a>
-      </div>
-    </section>
-
-    <footer>
-      <span>© 2026 Massimo Liuzzi</span>
-      <span><a href="./app-ads.txt">app-ads.txt</a></span>
-    </footer>
+    </aside>
   </main>
 </body>
+
 </html>

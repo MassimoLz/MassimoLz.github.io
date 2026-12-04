@@ -1,0 +1,225 @@
+================================================================================
+                    INFORMATIVA SULLA PRIVACY (PRIVACY POLICY)
+                              LOCKSMITH HEIST
+================================================================================
+********************************************************************************
+                       VERSIONE ITALIANA (GDPR / UE)
+********************************************************************************
+
+INFORMATIVA SULLA PRIVACY DI "LOCKSMITH HEIST"
+Ultimo aggiornamento: 3 Dicembre 2026
+
+La presente Informativa sulla Privacy descrive come l'applicazione mobile
+"Locksmith Heist" (di seguito l'"App"), sviluppata e distribuita da
+Massimo Liuzzi (di seguito il "Titolare"), gestisce i dati degli utenti in
+conformità al Regolamento (UE) 2016/679 (GDPR), al D.Lgs. 196/2003 (Codice in
+materia di protezione dei dati personali) e alle norme di Google Play.
+
+--------------------------------------------------------------------------------
+1. TITOLARE DEL TRATTAMENTO E CONTATTI
+--------------------------------------------------------------------------------
+Titolare del trattamento: Massimo Liuzzi
+Paese: Italia
+Email di contatto per richieste sulla privacy: massimoliuzzi2000@gmail.com
+Sito web: https://massimolz.github.io/
+
+--------------------------------------------------------------------------------
+2. QUALI DATI VENGONO RACCOLTI E DOVE VENGONO SALVATI
+--------------------------------------------------------------------------------
+L'App non dispone di server propri, non richiede registrazione online, non
+raccoglie indirizzi email, numeri di telefono, posizione GPS precisa, foto,
+contatti o microfono, e non prevede acquisti in-app (pagamenti).
+
+A) Dati salvati ESCLUSIVAMENTE in locale sul tuo dispositivo:
+   Per consentire il funzionamento del gioco, l'App salva localmente nella
+   memoria privata del dispositivo (non accessibile al Titolare né inviata via
+   Internet):
+   - Un nickname di fantasia scelto liberamente dall'utente (nessun dato reale
+     richiesto);
+   - Progressi di gioco (livelli sbloccati, stelle, migliori tempi, modalità
+     Hardcore, valute virtuali interne Oro e Gemme, skin cosmetiche, booster,
+     trofei e tutorial visualizzati);
+   - Preferenze dell'app (lingua selezionata, volumi audio, vibrazione aptica).
+
+   Questi dati rimangono esclusivamente sul tuo dispositivo e non vengono mai
+   trasmessi a server esterni. Puoi eliminarli in qualsiasi momento cancellando
+   i dati dell'app dalle impostazioni di Android o disinstallando l'App.
+
+B) Dati raccolti da servizi di terze parti (Pubblicità — Google AdMob):
+   L'App è gratuita e finanziata tramite annunci pubblicitari (video con premio
+   facoltativi e annunci interstiziali) gestiti tramite il servizio Google AdMob
+   (Google LLC / Google Ireland Limited) e Google User Messaging Platform (UMP).
+
+   Per erogare annunci pertinenti o non personalizzati, limitare la frequenza
+   degli annunci, prevenire frodi e misurare le prestazioni pubblicitarie,
+   Google AdMob e i suoi partner pubblicitari possono raccogliere e trattare
+   automaticamente:
+   - Identificatore pubblicitario del dispositivo (Android Advertising ID / AAID)
+     e altri identificatori tecnici del dispositivo;
+   - Indirizzo IP (utilizzato anche per stimare la posizione geografica
+     approssimativa a livello di Paese/regione e prevenire frodi);
+   - Informazioni tecniche su dispositivo e app (modello, versione Android,
+     lingua di sistema, risoluzione schermo, versione dell'App);
+   - Dati di interazione con gli annunci (visualizzazioni, clic) e dati
+     diagnostici/di prestazione dell'SDK pubblicitario.
+
+   Per maggiori dettagli su come Google tratta questi dati:
+   - Norme sulla privacy di Google: https://policies.google.com/privacy
+   - Come Google utilizza i dati nelle app partner:
+     https://policies.google.com/technologies/partner-sites
+   - Partner tecnologici pubblicitari di Google:
+     https://support.google.com/admob/answer/9012903
+
+--------------------------------------------------------------------------------
+3. PERMESSI DEL DISPOSITIVO UTILIZZATI
+--------------------------------------------------------------------------------
+L'App utilizza esclusivamente i seguenti permessi Android:
+- INTERNET e ACCESS_NETWORK_STATE: necessari unicamente per caricare gli annunci
+  Google AdMob e il modulo di consenso GDPR/UMP.
+- VIBRATE: utilizzato per il feedback aptico durante i minigiochi (disattivabile
+  in qualsiasi momento dalle Impostazioni dell'App).
+- AD_ID (Android Advertising ID): utilizzato dall'SDK di Google AdMob nel
+  rispetto delle preferenze di consenso dell'utente.
+
+--------------------------------------------------------------------------------
+4. BASE GIURIDICA DEL TRATTAMENTO (ART. 6 GDPR)
+--------------------------------------------------------------------------------
+- Salvataggio locale dei progressi di gioco: esecuzione del servizio richiesto
+  dall'utente (Art. 6, par. 1, lett. b GDPR), trattato esclusivamente in locale.
+- Annunci personalizzati, accesso a identificatori pubblicitari e misurazione
+  avanzata (ove applicabile in SEE/UK/Svizzera): consenso esplicito dell'utente
+  (Art. 6, par. 1, lett. a GDPR), raccolto tramite Google User Messaging Platform
+  (UMP) al primo avvio dell'App.
+- Annunci non personalizzati, sicurezza tecnica e prevenzione frodi: legittimo
+  interesse o consenso secondo le preferenze espresse nel modulo UMP.
+
+--------------------------------------------------------------------------------
+5. GESTIONE E REVOCA DEL CONSENSO (GDPR / OPZIONI PRIVACY)
+--------------------------------------------------------------------------------
+Se ti trovi nello Spazio Economico Europeo (SEE), nel Regno Unito o in Svizzera:
+- Al primo avvio dell'App ti verrà mostrato il banner di consenso certificato
+  Google UMP per scegliere liberamente se accettare o rifiutare gli annunci
+  personalizzati.
+- Puoi modificare o revocare il tuo consenso in qualsiasi momento aprendo
+  l'App -> Impostazioni -> "PRIVACY & CONSENSO ANNUNCI".
+- Puoi inoltre reimpostare o eliminare l'ID pubblicitario del tuo dispositivo
+  dalle impostazioni di Android:
+  Impostazioni -> Google -> Annunci (oppure Impostazioni -> Privacy -> Annunci).
+
+--------------------------------------------------------------------------------
+6. CONSERVAZIONE E TRASFERIMENTO DEI DATI
+--------------------------------------------------------------------------------
+- I dati di gioco locali restano sul dispositivo fino alla cancellazione dei
+  dati dell'app o alla disinstallazione da parte dell'utente.
+- Per i dati trattati da Google AdMob, i tempi di conservazione e gli eventuali
+  trasferimenti verso Paesi extra-UE (es. Stati Uniti, tutelati da Data Privacy
+  Framework UE-USA e Clausole Contrattuali Standard) sono disciplinati dalle
+  norme sulla privacy di Google.
+
+--------------------------------------------------------------------------------
+7. PRIVACY DEI MINORI
+--------------------------------------------------------------------------------
+L'App non è destinata a bambini di età inferiore ai 13 anni (o inferiore all'età
+minima prevista dalla legge nel proprio Paese di residenza, es. 14 anni in
+Italia per il consenso digitale autonomo ai sensi dell'art. 2-quinquies del
+D.Lgs. 196/2003, o 16 anni ove previsto in UE).
+Il Titolare non raccoglie consapevolmente dati personali di minori. Se sei un
+genitore o tutore e ritieni che un minore abbia fornito dati personali, scrivi a
+massimoliuzzi2000@gmail.com.
+
+--------------------------------------------------------------------------------
+8. DIRITTI DELL'INTERESSATO (ARTT. 15-22 GDPR)
+--------------------------------------------------------------------------------
+In base al GDPR hai il diritto di:
+- accedere ai tuoi dati, chiederne la rettifica o la cancellazione;
+- limitare o opporti al trattamento;
+- revocare il consenso in qualsiasi momento senza pregiudicare la liceità del
+  trattamento precedente;
+- proporre reclamo all'Autorità Garante per la protezione dei dati personali
+  (in Italia: https://www.garanteprivacy.it).
+
+Poiché il Titolare non archivia alcun dato personale su propri server, puoi
+eliminare subito i dati locali disinstallando l'App e gestire i dati relativi
+agli annunci tramite le opzioni privacy di Google e dell'App. Per qualsiasi
+richiesta puoi scrivere a: massimoliuzzi2000@gmail.com.
+
+--------------------------------------------------------------------------------
+9. MODIFICHE A QUESTA INFORMATIVA
+--------------------------------------------------------------------------------
+Il Titolare si riserva il diritto di aggiornare periodicamente la presente
+Informativa sulla Privacy (ad esempio in caso di aggiornamenti tecnici,
+normativi o commerciali). La data di "Ultimo aggiornamento" in cima alla pagina
+indicherà sempre la versione più recente.
+
+
+********************************************************************************
+                       ENGLISH VERSION (GLOBAL / CCPA)
+********************************************************************************
+
+PRIVACY POLICY FOR "LOCKSMITH HEIST"
+Last updated: December 3, 2026
+
+This Privacy Policy explains how the mobile game "Locksmith Heist" ("the App"),
+developed by Massimo Liuzzi ("we", "us", or "our"), handles user information in
+compliance with the EU General Data Protection Regulation (GDPR), Google Play
+policies, and applicable US privacy laws (including CCPA/CPRA).
+
+1. CONTACT INFORMATION
+   Developer / Data Controller: Massimo Liuzzi
+   Country: Italy
+   Privacy contact email: massimoliuzzi2000@gmail.com
+   Website: https://massimolz.github.io/
+
+2. INFORMATION COLLECTED
+   We do NOT operate backend servers, do NOT require online accounts, do NOT
+   offer in-app purchases, and do NOT collect emails, phone numbers, real names,
+   precise GPS location, photos, contacts, or microphone data.
+
+   A) Local-Only Game Data (Stored Exclusively on Your Device):
+      The App stores your chosen display nickname, game progress (levels, stars,
+      best times, Hardcore progress, virtual Gold/Gems, cosmetic skins,
+      boosters, trophies), and app preferences (language, audio, haptics) solely
+      in private local storage on your device. We never access or receive this
+      data. You may erase it anytime by clearing app data or uninstalling.
+
+   B) Third-Party Advertising Data (Google AdMob & Google UMP):
+      The App displays ads (optional rewarded videos and interstitial ads)
+      through Google AdMob (Google LLC / Google Ireland Limited) and manages
+      consent through Google User Messaging Platform (UMP).
+      Google AdMob and its ad partners may automatically collect:
+      - Advertising ID (Android AAID) and device identifiers;
+      - IP address (used for coarse location estimation and fraud prevention);
+      - Technical device/app info (model, OS version, language, app version);
+      - Ad interaction, measurement, and SDK diagnostic data.
+
+      Google Privacy Policy: https://policies.google.com/privacy
+      How Google uses data from partner apps:
+      https://policies.google.com/technologies/partner-sites
+
+3. DEVICE PERMISSIONS
+   - INTERNET & ACCESS_NETWORK_STATE: used solely to load Google AdMob ads and
+     the GDPR/UMP consent form.
+   - VIBRATE: used for gameplay haptic feedback (can be disabled in Settings).
+   - AD_ID: used by Google Mobile Ads SDK according to your consent choices.
+
+4. CONSENT, OPT-OUT & YOUR PRIVACY RIGHTS (GDPR / CCPA)
+   - EEA/UK/Switzerland users: You can choose personalized or non-personalized
+     ads via the Google UMP dialog at launch and update or withdraw your consent
+     anytime via App Settings -> "AD PRIVACY & CONSENT".
+   - Android System Opt-Out: You can reset or delete your Advertising ID in
+     Android Settings -> Google -> Ads (or Privacy -> Ads).
+   - California residents (CCPA/CPRA): We do not sell personal information to
+     third parties for monetary value. You may limit ad tracking using the
+     consent controls and Android system settings described above, and contact
+     us at massimoliuzzi2000@gmail.com with any privacy inquiries.
+
+5. CHILDREN'S PRIVACY
+   The App is not directed to children under the age of 13 (or the minimum
+   applicable digital consent age in your jurisdiction, up to 16 in parts of
+   the EEA). We do not knowingly collect personal information from children. If
+   you believe a child has provided personal data, please contact us at
+   massimoliuzzi2000@gmail.com.
+
+6. CHANGES TO THIS PRIVACY POLICY
+   We may update this Privacy Policy from time to time. Any updates will be
+   reflected by the "Last updated" date at the top of this page.

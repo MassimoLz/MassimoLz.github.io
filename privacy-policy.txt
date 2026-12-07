@@ -7,7 +7,7 @@
 ********************************************************************************
 
 INFORMATIVA SULLA PRIVACY DI "LOCKSMITH HEIST"
-Ultimo aggiornamento: 3 Dicembre 2026
+Ultimo aggiornamento: 7 Dicembre 2026
 
 La presente Informativa sulla Privacy descrive come l'applicazione mobile
 "Locksmith Heist" (di seguito l'"App"), sviluppata e distribuita da
@@ -39,7 +39,16 @@ A) Dati salvati ESCLUSIVAMENTE in locale sul tuo dispositivo:
    - Progressi di gioco (livelli sbloccati, stelle, migliori tempi, modalità
      Hardcore, valute virtuali interne Oro e Gemme, skin cosmetiche, booster,
      trofei e tutorial visualizzati);
-   - Preferenze dell'app (lingua selezionata, volumi audio, vibrazione aptica).
+   - Preferenze dell'app (lingua selezionata, volumi audio, vibrazione aptica) e
+     un flag booleano anonimo relativo alla fascia di consenso pubblicitario
+     (under 16 / under 13) per evitare di richiedere la verifica ad ogni avvio.
+
+   Verifica dell'età (solo in memoria RAM):
+   Nella schermata iniziale, l'App richiede l'età esclusivamente per determinare
+   la conformità alle norme UE sul consenso digitale (Art. 8 GDPR, soglia 16
+   anni). Il controllo viene eseguito unicamente nella memoria volatile (RAM)
+   del dispositivo e il valore inserito viene scartato immediatamente: NON viene
+   mai salvato su disco né trasmesso ad alcun server.
 
    Questi dati rimangono esclusivamente sul tuo dispositivo e non vengono mai
    trasmessi a server esterni. Puoi eliminarli in qualsiasi momento cancellando
@@ -97,11 +106,17 @@ L'App utilizza esclusivamente i seguenti permessi Android:
 5. GESTIONE E REVOCA DEL CONSENSO (GDPR / OPZIONI PRIVACY)
 --------------------------------------------------------------------------------
 Se ti trovi nello Spazio Economico Europeo (SEE), nel Regno Unito o in Svizzera:
-- Al primo avvio dell'App ti verrà mostrato il banner di consenso certificato
-  Google UMP per scegliere liberamente se accettare o rifiutare gli annunci
-  personalizzati.
-- Puoi modificare o revocare il tuo consenso in qualsiasi momento aprendo
+- Per gli utenti di età pari o superiore a 16 anni: al primo avvio (dopo la
+  verifica in RAM) viene mostrato il banner di consenso certificato Google UMP
+  per scegliere liberamente se accettare o rifiutare gli annunci personalizzati.
+  Puoi modificare o revocare il tuo consenso in qualsiasi momento aprendo
   l'App -> Impostazioni -> "PRIVACY & CONSENSO ANNUNCI".
+- Per gli utenti di età inferiore a 16 anni: gli annunci personalizzati vengono
+  disattivati automaticamente e l'App mostra esclusivamente annunci non
+  personalizzati tramite i parametri ufficiali Google AdMob
+  (Tag for Under Age of Consent / TFUA e flag NPA; per gli utenti sotto i 13
+  anni anche Tag for Child-Directed Treatment / TFCD e classificazione contenuti
+  massima "G").
 - Puoi inoltre reimpostare o eliminare l'ID pubblicitario del tuo dispositivo
   dalle impostazioni di Android:
   Impostazioni -> Google -> Annunci (oppure Impostazioni -> Privacy -> Annunci).
@@ -157,7 +172,7 @@ indicherà sempre la versione più recente.
 ********************************************************************************
 
 PRIVACY POLICY FOR "LOCKSMITH HEIST"
-Last updated: December 3, 2026
+Last updated: December 7, 2026
 
 This Privacy Policy explains how the mobile game "Locksmith Heist" ("the App"),
 developed by Massimo Liuzzi ("we", "us", or "our"), handles user information in
@@ -178,9 +193,16 @@ policies, and applicable US privacy laws (including CCPA/CPRA).
    A) Local-Only Game Data (Stored Exclusively on Your Device):
       The App stores your chosen display nickname, game progress (levels, stars,
       best times, Hardcore progress, virtual Gold/Gems, cosmetic skins,
-      boosters, trophies), and app preferences (language, audio, haptics) solely
-      in private local storage on your device. We never access or receive this
+      boosters, trophies), app preferences (language, audio, haptics), and an
+      anonymous boolean ad-compliance flag (under 16 / under 13) solely in
+      private local storage on your device. We never access or receive this
       data. You may erase it anytime by clearing app data or uninstalling.
+
+      Age Check (RAM-Only):
+      On the initial screen, the App asks for your age solely to determine
+      eligibility for personalized ad consent under EU GDPR (age 16 threshold).
+      The age check runs strictly in volatile memory (RAM) and the entered value
+      is discarded immediately — it is NEVER stored on disk or transmitted.
 
    B) Third-Party Advertising Data (Google AdMob & Google UMP):
       The App displays ads (optional rewarded videos and interstitial ads)
@@ -203,9 +225,13 @@ policies, and applicable US privacy laws (including CCPA/CPRA).
    - AD_ID: used by Google Mobile Ads SDK according to your consent choices.
 
 4. CONSENT, OPT-OUT & YOUR PRIVACY RIGHTS (GDPR / CCPA)
-   - EEA/UK/Switzerland users: You can choose personalized or non-personalized
-     ads via the Google UMP dialog at launch and update or withdraw your consent
-     anytime via App Settings -> "AD PRIVACY & CONSENT".
+   - Users aged 16+ (EEA/UK/Switzerland): You can choose personalized or
+     non-personalized ads via the Google UMP dialog at launch and update or
+     withdraw your consent anytime via App Settings -> "AD PRIVACY & CONSENT".
+   - Users under 16: Personalized ads are automatically disabled and the App
+     serves strictly non-personalized ads using official Google AdMob flags
+     (Tag for Under Age of Consent / TFUA and NPA; for users under 13, also
+     Tag for Child-Directed Treatment / TFCD and max ad content rating "G").
    - Android System Opt-Out: You can reset or delete your Advertising ID in
      Android Settings -> Google -> Ads (or Privacy -> Ads).
    - California residents (CCPA/CPRA): We do not sell personal information to

@@ -1,0 +1,214 @@
+================================================================================
+              END-USER LICENSE AGREEMENT (EULA) / TERMINI DI SERVIZIO
+                                LOCKSMITH HEIST
+================================================================================
+********************************************************************************
+                       VERSIONE ITALIANA (UE / ITALIA)
+********************************************************************************
+
+CONTRATTO DI LICENZA CON L'UTENTE FINALE (EULA) DI "LOCKSMITH HEIST"
+Versione: 1.0
+Ultimo aggiornamento: 11 Dicembre 2026
+
+Il presente Contratto di Licenza con l'Utente Finale ("EULA" o "Termini") è un
+accordo legalmente vincolante tra te (l'"Utente") e Massimo Liuzzi (il
+"Licenziante" o "Sviluppatore", con sede in Italia, email:
+massimoliuzzi2000@gmail.com, sito web: https://massimolz.github.io/) relativo
+all'utilizzo dell'applicazione mobile "Locksmith Heist" (l'"App").
+
+Spuntando la casella di accettazione nell'App o scaricando, installando o
+utilizzando l'App, accetti integralmente i presenti Termini e l'Informativa
+sulla Privacy. Se non accetti, non utilizzare l'App e disinstallala dal tuo
+dispositivo.
+
+--------------------------------------------------------------------------------
+1. CONCESSIONE DI LICENZA LIMITATA
+--------------------------------------------------------------------------------
+Il Licenziante concede all'Utente una licenza personale, limitata, non
+esclusiva, non trasferibile, non sublicenziabile e revocabile per scaricare,
+installare e utilizzare l'App esclusivamente per scopi personali e di
+intrattenimento non commerciale su dispositivi mobili compatibili di proprietà
+o sotto il controllo dell'Utente, nel rispetto dei Termini di Google Play.
+
+--------------------------------------------------------------------------------
+2. PROPRIETÀ INTELLETTUALE E RESTRIZIONI
+--------------------------------------------------------------------------------
+Tutti i diritti, titoli e interessi relativi all'App — inclusi codice sorgente,
+grafica, illustrazioni, animazioni, suoni, musiche, testi, layout, interfaccia
+e il nome "Locksmith Heist" — sono di proprietà esclusiva del Licenziante (o
+dei rispettivi licenzianti terzi) e sono protetti dalle leggi sul diritto
+d'autore e sulla proprietà intellettuale.
+
+L'Utente NON può:
+- copiare, modificare, adattare, tradurre o creare opere derivate dall'App;
+- decompilare, disassemblare, decifrare o effettuare reverse engineering
+  dell'App, salvo quanto espressamente consentito da norme inderogabili di legge;
+- vendere, noleggiare, ridistribuire, pubblicare o sfruttare commercialmente
+  l'App o parti di essa;
+- utilizzare cheat, mod non autorizzate, script di automazione o alterare il
+  funzionamento degli annunci pubblicitari o dei salvataggi.
+
+--------------------------------------------------------------------------------
+3. OGGETTI VIRTUALI, VALUTE E SALVATAGGI LOCALI
+--------------------------------------------------------------------------------
+- Le valute virtuali ("Oro", "Gemme"), i booster, le skin cosmetiche, le casse
+  premio e i trofei presenti nell'App sono esclusivamente elementi ludici privi
+  di qualsiasi valore monetario nel mondo reale. Non possono essere convertiti
+  in denaro, trasferiti a terzi o rimborsati.
+- L'App è gratuita e non prevede acquisti in-app (pagamenti reali).
+- Tutti i progressi di gioco vengono salvati esclusivamente in locale sul
+  dispositivo dell'Utente. Lo Sviluppatore non mantiene copie su server esterni
+  e non è responsabile per l'eventuale perdita dei progressi causata da
+  disinstallazione, cancellazione dei dati dell'app, ripristino, guasto o
+  cambio del dispositivo.
+
+--------------------------------------------------------------------------------
+4. CONTENUTO LUDICO (DISCLAIMER TEMATICO)
+--------------------------------------------------------------------------------
+"Locksmith Heist" è un videogioco puzzle/arcade di pura finzione. Tutte le
+meccaniche di gioco (serrature, casseforti, circuiti, trapani e ambientazioni)
+sono rappresentazioni stilizzate a solo scopo di intrattenimento e NON
+costituiscono istruzioni reali né incoraggiano alcuna attività illecita.
+
+--------------------------------------------------------------------------------
+5. PUBBLICITÀ E SERVIZI DI TERZE PARTI
+--------------------------------------------------------------------------------
+L'App è supportata da annunci pubblicitari forniti da Google AdMob (Google LLC /
+Google Ireland Limited) e gestisce il consenso tramite Google User Messaging
+Platform (UMP). L'utilizzo degli annunci è soggetto anche alle norme e ai
+termini di Google. Lo Sviluppatore non controlla né è responsabile per il
+contenuto, la disponibilità o i siti esterni collegati agli annunci di terze
+parti.
+
+--------------------------------------------------------------------------------
+6. REQUISITI DI ETÀ E PRIVACY
+--------------------------------------------------------------------------------
+L'App è destinata a utenti conformi ai requisiti di età indicati su Google Play
+e applica la verifica dell'età in RAM per adeguare gli annunci alle norme UE
+(GDPR Art. 8). Il trattamento dei dati è disciplinato dall'Informativa sulla
+Privacy disponibile su https://massimolz.github.io/privacy-policy.txt.
+
+--------------------------------------------------------------------------------
+7. ESCLUSIONE DI GARANZIE E LIMITAZIONE DI RESPONSABILITÀ
+--------------------------------------------------------------------------------
+Nei limiti massimi consentiti dalla legge applicabile, l'App è fornita "così
+com'è" ("AS IS") e "secondo disponibilità" ("AS AVAILABLE"), senza garanzie di
+assenza di errori, interruzioni o compatibilità con tutti i dispositivi.
+
+Nei limiti massimi consentiti dalla legge, lo Sviluppatore non sarà responsabile
+per danni indiretti, incidentali, perdita di dati locali o malfunzionamenti
+derivanti dall'uso o dall'impossibilità di usare l'App. Nulla nei presenti
+Termini esclude o limita la responsabilità in caso di dolo o colpa grave né
+pregiudica i diritti inderogabili riconosciuti al consumatore dal Codice del
+Consumo (D.Lgs. 206/2005) e dalla normativa europea applicabile.
+
+--------------------------------------------------------------------------------
+8. AGGIORNAMENTI, SOSPENSIONE E CESSAZIONE
+--------------------------------------------------------------------------------
+Lo Sviluppatore può aggiornare, modificare o interrompere l'App (o alcune sue
+funzionalità) in qualsiasi momento. La presente licenza resta valida fino alla
+sua cessazione: l'Utente può terminarla in ogni momento disinstallando l'App;
+la licenza cessa automaticamente in caso di violazione dei presenti Termini.
+
+--------------------------------------------------------------------------------
+9. MODIFICHE ALL'EULA
+--------------------------------------------------------------------------------
+I presenti Termini possono essere aggiornati periodicamente. In caso di
+modifiche sostanziali verrà aggiornata la versione e la data in cima al
+documento e potrà essere richiesta una nuova accettazione nell'App.
+
+--------------------------------------------------------------------------------
+10. LEGGE APPLICABILE E CONTATTI
+--------------------------------------------------------------------------------
+I presenti Termini sono regolati dalla legge italiana, fatti salvi eventuali
+diritti inderogabili previsti dalla legge del Paese di residenza abituale del
+consumatore nell'Unione Europea.
+Per qualsiasi domanda o segnalazione: massimoliuzzi2000@gmail.com
+
+
+********************************************************************************
+                       ENGLISH VERSION (GLOBAL / EU)
+********************************************************************************
+
+END-USER LICENSE AGREEMENT (EULA) FOR "LOCKSMITH HEIST"
+Version: 1.0
+Last updated: December 11, 2026
+
+This End-User License Agreement ("EULA" or "Terms") is a legally binding
+agreement between you ("User") and Massimo Liuzzi ("Licensor" or "Developer",
+based in Italy, email: massimoliuzzi2000@gmail.com, website:
+https://massimolz.github.io/) governing your use of the mobile game
+"Locksmith Heist" (the "App").
+
+By checking the acceptance box in the App or by downloading, installing, or
+using the App, you agree to these Terms and our Privacy Policy. If you do not
+agree, do not use the App and uninstall it from your device.
+
+1. LIMITED LICENSE GRANT
+   Licensor grants you a personal, limited, non-exclusive, non-transferable,
+   non-sublicensable, revocable license to download, install, and play the App
+   solely for personal, non-commercial entertainment on compatible mobile
+   devices you own or control, in compliance with Google Play Terms.
+
+2. INTELLECTUAL PROPERTY & RESTRICTIONS
+   All rights, title, and interest in and to the App — including source code,
+   artwork, animations, audio, music, text, UI, and the "Locksmith Heist" name —
+   belong exclusively to Licensor (or respective third-party licensors) and are
+   protected by copyright and intellectual property laws.
+   You may NOT:
+   - copy, modify, adapt, translate, or create derivative works of the App;
+   - decompile, disassemble, or reverse engineer the App except to the extent
+     expressly permitted by mandatory applicable law;
+   - sell, rent, redistribute, or commercially exploit the App;
+   - use cheats, unauthorized mods, automation scripts, or interfere with ads
+     or local save data.
+
+3. VIRTUAL ITEMS, CURRENCIES & LOCAL SAVES
+   - In-game virtual currencies ("Gold", "Gems"), boosters, cosmetic skins,
+     loot crates, and trophies are purely entertainment items with zero real-world
+     monetary value. They cannot be redeemed for cash, transferred, or refunded.
+   - The App is free to play and includes no real-money in-app purchases.
+   - All game progress is stored solely locally on your device. Developer does
+     not keep server backups and is not responsible for lost progress due to
+     uninstallation, clearing app data, device reset, failure, or replacement.
+
+4. FICTIONAL GAMEPLAY DISCLAIMER
+   "Locksmith Heist" is a fictional puzzle/arcade video game. All lockpicking,
+   safe-cracking, circuit, and drilling mechanics are stylized entertainment
+   puzzles and do NOT represent real-world instructions or encourage unlawful
+   activity.
+
+5. THIRD-PARTY ADVERTISING
+   The App is supported by advertisements provided by Google AdMob (Google LLC /
+   Google Ireland Limited) and manages consent via Google User Messaging
+   Platform (UMP). Developer does not control and is not responsible for
+   third-party ad content, availability, or external websites linked from ads.
+
+6. AGE REQUIREMENTS & PRIVACY
+   The App applies an in-RAM age check to configure ad privacy in compliance
+   with EU GDPR (Article 8). Data handling is governed by our Privacy Policy at
+   https://massimolz.github.io/privacy-policy.txt.
+
+7. DISCLAIMER OF WARRANTIES & LIMITATION OF LIABILITY
+   To the fullest extent permitted by applicable law, the App is provided "AS IS"
+   and "AS AVAILABLE" without warranties of any kind, including uninterrupted or
+   error-free operation. To the fullest extent permitted by law, Developer shall
+   not be liable for indirect or incidental damages or loss of local save data.
+   Nothing in these Terms limits liability for willful misconduct or gross
+   negligence, nor affects mandatory consumer rights under EU/Italian law.
+
+8. UPDATES & TERMINATION
+   Developer may update, modify, or discontinue the App at any time. You may
+   terminate this license at any time by uninstalling the App. This license
+   terminates automatically if you breach these Terms.
+
+9. CHANGES TO THESE TERMS
+   We may update these Terms periodically. Material changes will update the
+   version and "Last updated" date at the top of this document and may require
+   re-acceptance inside the App.
+
+10. GOVERNING LAW & CONTACT
+    These Terms are governed by the laws of Italy, without prejudice to
+    mandatory consumer protection laws of your country of habitual residence in
+    the European Union.
+    Contact: massimoliuzzi2000@gmail.com

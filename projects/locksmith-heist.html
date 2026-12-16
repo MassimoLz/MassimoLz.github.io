@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Locksmith Heist — Gioco mobile puzzle e arcade per Android di Massimo Liuzzi. Dettagli, permessi, Informativa sulla Privacy e Contratto di Licenza (EULA).">
+  <meta name="theme-color" content="#0A0E17">
+  <title>Locksmith Heist — Massimo Liuzzi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/projects.js" defer></script>
+</head>
+<body data-project="locksmith">
+  <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <a class="brand" href="../index.html" aria-label="Massimo Liuzzi — Home">
+        <span class="brand-mark" aria-hidden="true">ML</span>
+        <span>Massimo Liuzzi</span>
+      </a>
+
+      <nav aria-label="Navigazione principale">
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="./locksmith-heist.html" aria-current="page">Locksmith Heist</a></li>
+          <li><a href="./taskly.html">Taskly</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../eula.html">EULA</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Attiva tema chiaro">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+
+        <a href="#documenti-legali" class="btn btn--primary nav-cta">Privacy &amp; EULA</a>
+
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Apri menu di navigazione">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="17" x2="21" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" data-mobile-drawer hidden>
+    <ul class="mobile-nav-list">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="./locksmith-heist.html" aria-current="page">Locksmith Heist</a></li>
+      <li><a href="./taskly.html">Taskly</a></li>
+      <li><a href="../privacy.html">Privacy Policy</a></li>
+      <li><a href="../eula.html">EULA</a></li>
+    </ul>
+    <a href="mailto:massimoliuzzi2000@gmail.com" class="btn btn--primary">Contatta lo sviluppatore</a>
+  </div>
+
+  <main id="contenuto">
+    <section class="project-hero" data-enter>
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Percorso">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#progetti">Progetti</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Locksmith Heist</span>
+        </nav>
+
+        <div class="project-hero-grid">
+          <div>
+            <div class="project-identity">
+              <div class="project-hero-icon">
+                <img src="../images4websites/icona-locksmithheist.png" alt="Icona di Locksmith Heist" width="92" height="92">
+              </div>
+              <div>
+                <span class="pill pill--accent">Puzzle / Arcade · Android</span>
+                <h1>Locksmith Heist</h1>
+              </div>
+            </div>
+
+            <p class="hero-lead">
+              Videogioco mobile puzzle e arcade incentrato su meccaniche stilizzate di serrature, casseforti, circuiti e trapani, progettato per funzionare completamente in locale senza account online né acquisti in-app.
+            </p>
+
+            <div class="btn-row project-hero-actions">
+              <!-- Placeholder link store Locksmith Heist: aggiungi href="https://play.google.com/..." e sostituisci btn--disabled con btn--primary quando pubblicato -->
+              <a class="btn btn--disabled" aria-disabled="true" title="Link Google Play in arrivo">
+                Google Play — Link in arrivo
+              </a>
+              <a href="#documenti-legali" class="btn btn--secondary">Documenti legali</a>
+            </div>
+
+            <div class="project-meta-strip">
+              <div class="meta-cell">
+                <span>Piattaforma</span>
+                <strong>Android (Google Play)</strong>
+              </div>
+              <div class="meta-cell">
+                <span>Modello</span>
+                <strong>Gratuito · 0 acquisti in-app</strong>
+              </div>
+              <div class="meta-cell">
+                <span>Salvataggi</span>
+                <strong>100% locali sul dispositivo</strong>
+              </div>
+            </div>
+          </div>
+
+          <aside class="project-side-card" aria-label="Scheda tecnica di Locksmith Heist">
+            <h3>Scheda tecnica</h3>
+            <ul class="spec-list">
+              <li>
+                <span>Sviluppatore</span>
+                <strong>Massimo Liuzzi</strong>
+              </li>
+              <li>
+                <span>Genere</span>
+                <strong>Puzzle / Arcade</strong>
+              </li>
+              <li>
+                <span>Lingue supportate</span>
+                <strong>Italiano &amp; Inglese</strong>
+              </li>
+              <li>
+                <span>Pubblicità e consenso</span>
+                <strong>Google AdMob + UMP</strong>
+              </li>
+              <li>
+                <span>Documenti allegati</span>
+                <strong>Privacy Policy &amp; EULA v1.0</strong>
+              </li>
+            </ul>
+            <a href="mailto:massimoliuzzi2000@gmail.com?subject=Supporto%20Locksmith%20Heist" class="btn btn--secondary">
+              Richiedi supporto
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Caratteristiche del gioco</h2>
+            <p>Seleziona una categoria per esplorare meccaniche, progressione e approccio alla privacy di Locksmith Heist.</p>
+          </div>
+        </div>
+
+        <div class="feature-shell">
+          <div class="tab-list" role="tablist" aria-label="Dettagli di Locksmith Heist" data-feature-tabs>
+            <button type="button" class="tab-btn" role="tab" id="tab-gameplay" aria-controls="panel-gameplay" aria-selected="true" tabindex="0">
+              <strong>Meccaniche puzzle e arcade</strong>
+              <span>Serrature, casseforti, circuiti e feedback aptico</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="tab-progress" aria-controls="panel-progress" aria-selected="false" tabindex="-1">
+              <strong>Progressione e modalità Hardcore</strong>
+              <span>Livelli, stelle, tempi migliori e personalizzazione</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="tab-privacy" aria-controls="panel-privacy" aria-selected="false" tabindex="-1">
+              <strong>Privacy-first e zero server esterni</strong>
+              <span>Salvataggi locali e controllo del consenso GDPR</span>
+            </button>
+          </div>
+
+          <div id="panel-gameplay" class="tab-panel" role="tabpanel" aria-labelledby="tab-gameplay">
+            <h3>Sfide rapide di precisione</h3>
+            <p>
+              Ogni livello propone minigiochi stilizzati dedicati all'apertura di serrature, casseforti, circuiti elettronici e trapani, realizzati a puro scopo ludico e di intrattenimento.
+            </p>
+            <ul class="bullet-list">
+              <li>Feedback aptico integrato durante i minigiochi, disattivabile dalle impostazioni.</li>
+              <li>Tutorial integrati e controlli audio separati per musica ed effetti.</li>
+              <li>Esperienza giocabile senza creazione di account o registrazione online.</li>
+            </ul>
+          </div>
+
+          <div id="panel-progress" class="tab-panel" role="tabpanel" aria-labelledby="tab-progress" hidden>
+            <h3>Rigiochabilità senza pagamenti reali</h3>
+            <p>
+              Tutti i contenuti sbloccabili si ottengono giocando: Locksmith Heist è gratuito e non include acquisti in-app con denaro reale.
+            </p>
+            <ul class="bullet-list">
+              <li>Livelli sbloccabili con valutazione a stelle, migliori tempi e modalità Hardcore.</li>
+              <li>Valute virtuali interne (Oro e Gemme), booster, skin cosmetiche, casse premio e trofei.</li>
+              <li>Video con premio facoltativi e annunci interstiziali gestiti tramite Google AdMob.</li>
+            </ul>
+          </div>
+
+          <div id="panel-privacy" class="tab-panel" role="tabpanel" aria-labelledby="tab-privacy" hidden>
+            <h3>I tuoi progressi restano sul tuo dispositivo</h3>
+            <p>
+              L'app non dispone di server propri e non raccoglie email, numeri di telefono, posizione GPS precisa, foto, contatti o microfono.
+            </p>
+            <ul class="bullet-list">
+              <li>Nickname di fantasia, progressi e preferenze salvati solo nella memoria privata Android.</li>
+              <li>Banner certificato Google UMP per gestire o revocare il consenso agli annunci in SEE, UK e Svizzera.</li>
+              <li>Verifica dell'età eseguita esclusivamente in RAM per adeguare gli annunci al GDPR (Art. 8).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="documenti-legali" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Privacy Policy ed EULA di Locksmith Heist</h2>
+            <p>Documenti ufficiali allegati all'applicazione, consultabili in versione web (Italiano e Inglese) o come file di testo grezzo.</p>
+          </div>
+        </div>
+
+        <div class="legal-attach-grid">
+          <article class="legal-doc-card">
+            <div>
+              <div class="legal-doc-meta">
+                <span class="pill pill--accent">GDPR &amp; CCPA</span>
+                <span class="pill">Aggiornata: 3 Dicembre 2026</span>
+              </div>
+              <h3>Informativa sulla Privacy (Privacy Policy)</h3>
+              <p>
+                Spiega nel dettaglio quali dati restano in locale sul dispositivo, come operano Google AdMob e Google UMP, quali permessi usa l'app e come esercitare i diritti GDPR.
+              </p>
+            </div>
+
+            <div class="btn-row">
+              <a href="../privacy.html" class="btn btn--primary">
+                Leggi Privacy Policy
+                <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </a>
+              <a href="../privacy-policy.txt" class="btn btn--secondary">File .txt</a>
+            </div>
+          </article>
+
+          <article class="legal-doc-card">
+            <div>
+              <div class="legal-doc-meta">
+                <span class="pill pill--accent">Versione 1.0</span>
+                <span class="pill">Aggiornata: 11 Dicembre 2026</span>
+              </div>
+              <h3>Contratto di Licenza (EULA / Termini di Servizio)</h3>
+              <p>
+                Disciplina la concessione di licenza d'uso, la proprietà intellettuale, le valute virtuali, il disclaimer ludico, gli annunci di terze parti e la legge applicabile.
+              </p>
+            </div>
+
+            <div class="btn-row">
+              <a href="../eula.html" class="btn btn--primary">
+                Leggi EULA
+                <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </a>
+              <a href="../EULA.txt" class="btn btn--secondary">File .txt</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Permessi Android utilizzati</h2>
+            <p>Locksmith Heist richiede esclusivamente i permessi minimi necessari al funzionamento del gioco e degli annunci.</p>
+          </div>
+        </div>
+
+        <div class="perms-grid">
+          <div class="perm-card">
+            <span class="perm-code">INTERNET &amp; ACCESS_NETWORK_STATE</span>
+            <h3>Rete per annunci e consenso</h3>
+            <p>Usati unicamente per caricare gli annunci Google AdMob e il modulo di consenso GDPR/UMP.</p>
+          </div>
+
+          <div class="perm-card">
+            <span class="perm-code">VIBRATE</span>
+            <h3>Feedback aptico</h3>
+            <p>Utilizzato per la vibrazione durante i minigiochi, disattivabile in qualsiasi momento dalle impostazioni.</p>
+          </div>
+
+          <div class="perm-card">
+            <span class="perm-code">AD_ID</span>
+            <h3>Identificatore pubblicitario</h3>
+            <p>Gestito dall'SDK di Google AdMob nel rispetto delle scelte di consenso espresse dall'utente.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="../index.html">
+            <span class="brand-mark" aria-hidden="true">ML</span>
+            <span>Massimo Liuzzi</span>
+          </a>
+          <p>Pagina ufficiale di Locksmith Heist con accesso diretto alla documentazione legale e al supporto tecnico.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Progetti</h3>
+          <ul class="footer-list">
+            <li><a href="./locksmith-heist.html">Locksmith Heist</a></li>
+            <li><a href="./taskly.html">Taskly</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Documenti Locksmith Heist</h3>
+          <ul class="footer-list">
+            <li><a href="../privacy.html">Privacy Policy (Web)</a></li>
+            <li><a href="../eula.html">EULA (Web)</a></li>
+            <li><a href="../privacy-policy.txt">privacy-policy.txt</a></li>
+            <li><a href="../EULA.txt">EULA.txt</a></li>
+            <li><a href="../app-ads.txt">app-ads.txt</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contatti</h3>
+          <ul class="footer-list">
+            <li><a href="mailto:massimoliuzzi2000@gmail.com">massimoliuzzi2000@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Massimo Liuzzi</span>
+        <span>Locksmith Heist</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

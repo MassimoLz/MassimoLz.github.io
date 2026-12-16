@@ -1,0 +1,22 @@
+{
+  "name": "Massimo Liuzzi — Giochi Mobile e Software",
+  "short_name": "Massimo Liuzzi",
+  "description": "Portale ufficiale di Massimo Liuzzi: giochi mobile Android (Locksmith Heist), applicazioni open source (Taskly) e documentazione legale.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0E17",
+  "theme_color": "#0A0E17",
+  "lang": "it",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/images4websites/icona-locksmithheist.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

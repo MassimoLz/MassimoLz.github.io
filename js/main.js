@@ -5,26 +5,33 @@
   const THEME_KEY = "ml-portal-theme";
   const root = document.documentElement;
 
+  function tr(key, fallback) {
+    if (window.ML_I18N && typeof window.ML_I18N.t === "function") {
+      const val = window.ML_I18N.t(key);
+      if (val && val !== key) return val;
+    }
+    return fallback;
+  }
+
+  function updateThemeButtonA11y() {
+    const btn = document.querySelector("[data-theme-toggle]");
+    if (!btn) return;
+    const isLight = root.getAttribute("data-theme") === "light";
+    const label = isLight
+      ? tr("theme.toDark", "Attiva tema scuro")
+      : tr("theme.toLight", "Attiva tema chiaro");
+    btn.setAttribute("aria-pressed", String(isLight));
+    btn.setAttribute("aria-label", label);
+    btn.setAttribute("title", label);
+  }
+
   function applyTheme(theme) {
     if (theme === "light") {
       root.setAttribute("data-theme", "light");
     } else {
       root.removeAttribute("data-theme");
     }
-
-    const btn = document.querySelector("[data-theme-toggle]");
-    if (btn) {
-      const isLight = theme === "light";
-      btn.setAttribute("aria-pressed", String(isLight));
-      btn.setAttribute(
-        "aria-label",
-        isLight ? "Attiva tema scuro" : "Attiva tema chiaro"
-      );
-      btn.setAttribute(
-        "title",
-        isLight ? "Passa al tema scuro" : "Passa al tema chiaro"
-      );
-    }
+    updateThemeButtonA11y();
   }
 
   function initTheme() {
@@ -56,12 +63,18 @@
     const drawer = document.querySelector("[data-mobile-drawer]");
     if (!toggle || !drawer) return;
 
-    const setOpen = (open) => {
-      toggle.setAttribute("aria-expanded", String(open));
+    const syncLabel = (open) => {
       toggle.setAttribute(
         "aria-label",
-        open ? "Chiudi menu di navigazione" : "Apri menu di navigazione"
+        open
+          ? tr("menu.close", "Chiudi menu di navigazione")
+          : tr("menu.open", "Apri menu di navigazione")
       );
+    };
+
+    const setOpen = (open) => {
+      toggle.setAttribute("aria-expanded", String(open));
+      syncLabel(open);
       drawer.classList.toggle("is-open", open);
       drawer.hidden = !open;
       document.body.style.overflow = open ? "hidden" : "";
@@ -87,6 +100,10 @@
       if (window.innerWidth > 900 && toggle.getAttribute("aria-expanded") === "true") {
         setOpen(false);
       }
+    });
+
+    window.addEventListener("ml:langchange", () => {
+      syncLabel(toggle.getAttribute("aria-expanded") === "true");
     });
   }
 
@@ -114,15 +131,13 @@
         }
 
         const label = button.querySelector("[data-copy-label]") || button;
-        const original = button.getAttribute("data-copy-default") || label.textContent;
-        button.setAttribute("data-copy-default", original);
         button.classList.add("is-copied");
-        label.textContent = "Copiato";
+        label.textContent = tr("copy.done", "Copiato");
 
         clearTimeout(timer);
         timer = setTimeout(() => {
           button.classList.remove("is-copied");
-          label.textContent = original;
+          label.textContent = tr("copy.default", "Copia");
         }, 2000);
       });
     });
@@ -132,5 +147,7 @@
     initTheme();
     initMobileMenu();
     initCopyButtons();
+
+    window.addEventListener("ml:langchange", updateThemeButtonA11y);
   });
 })();

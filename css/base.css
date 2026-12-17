@@ -218,6 +218,100 @@ code {
   gap: var(--s-3);
 }
 
+.lang-control {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-surface);
+  color: var(--ink-primary);
+  padding-inline: 10px 8px;
+  gap: 6px;
+  transition: border-color var(--dur-fast) ease, background-color var(--dur-fast) ease;
+}
+
+.lang-control:hover {
+  border-color: var(--border-strong);
+  background-color: var(--bg-elevated);
+}
+
+.lang-control:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.lang-control svg {
+  color: var(--ink-muted);
+  flex-shrink: 0;
+  pointer-events: none;
+}
+
+.lang-select {
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--ink-primary);
+  font-family: var(--font-mono);
+  font-size: var(--t-label);
+  font-weight: 600;
+  padding-right: 16px;
+  height: 100%;
+  cursor: pointer;
+  outline: none;
+}
+
+.lang-select option {
+  background-color: var(--bg-surface);
+  color: var(--ink-primary);
+}
+
+.lang-chevron {
+  position: absolute;
+  right: 8px;
+  pointer-events: none;
+}
+
+.mobile-lang-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-2);
+}
+
+.mobile-lang-btn {
+  min-height: 44px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-surface);
+  color: var(--ink-secondary);
+  font-family: var(--font-mono);
+  font-size: var(--t-small);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mobile-lang-btn[aria-pressed="true"] {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.legal-es-note {
+  margin-top: var(--s-4);
+  padding: 12px 16px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--accent-border);
+  background-color: var(--accent-soft);
+  color: var(--ink-primary);
+  font-size: var(--t-small);
+}
+
+.legal-es-note[hidden] {
+  display: none;
+}
+
 .theme-toggle,
 .menu-toggle {
   display: inline-flex;

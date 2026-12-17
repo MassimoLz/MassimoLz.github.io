@@ -1,5 +1,5 @@
 /**
- * legal.js — Selettore lingua IT/EN, indice interattivo con scroll-spy e barra di lettura
+ * legal.js — Selettore lingua IT/EN sincronizzato con i18n, indice con scroll-spy e barra di lettura
  */
 (function () {
   function initLegalReader() {
@@ -9,17 +9,25 @@
     const tocHeading = document.querySelector("[data-toc-title]");
     const progressBar = document.querySelector("[data-reading-progress]");
     const printBtn = document.querySelector("[data-print-doc]");
+    const esNotice = document.querySelector("[data-legal-es-note]");
 
     if (!langButtons.length || !panes.length) return;
 
     let observer = null;
 
-    function buildToc(activePane, lang) {
+    function buildToc(activePane, docLang) {
       if (!tocList) return;
       tocList.innerHTML = "";
 
       if (tocHeading) {
-        tocHeading.textContent = lang === "en" ? "Table of contents" : "Indice delle sezioni";
+        const siteLang = window.ML_I18N ? window.ML_I18N.getLang() : docLang;
+        if (siteLang === "es") {
+          tocHeading.textContent = "Índice de secciones";
+        } else if (docLang === "en") {
+          tocHeading.textContent = "Table of contents";
+        } else {
+          tocHeading.textContent = "Indice delle sezioni";
+        }
       }
 
       const sections = activePane.querySelectorAll("section.legal-section[id]");
@@ -64,35 +72,52 @@
       if (firstLink) firstLink.classList.add("is-active");
     }
 
-    function setLanguage(lang) {
+    function setDocumentLanguage(docLang) {
       let activePane = null;
 
       langButtons.forEach((btn) => {
-        const selected = btn.getAttribute("data-legal-lang") === lang;
+        const selected = btn.getAttribute("data-legal-lang") === docLang;
         btn.setAttribute("aria-selected", String(selected));
       });
 
       panes.forEach((pane) => {
-        const match = pane.getAttribute("data-lang-pane") === lang;
+        const match = pane.getAttribute("data-lang-pane") === docLang;
         pane.hidden = !match;
         if (match) activePane = pane;
       });
 
       if (activePane) {
-        buildToc(activePane, lang);
+        buildToc(activePane, docLang);
       }
+    }
+
+    function syncFromSiteLang(siteLang) {
+      if (esNotice) {
+        esNotice.hidden = siteLang !== "es";
+      }
+      const targetDocLang = siteLang === "it" ? "it" : "en";
+      setDocumentLanguage(targetDocLang);
     }
 
     langButtons.forEach((btn) => {
       btn.addEventListener("click", () => {
-        setLanguage(btn.getAttribute("data-legal-lang"));
+        setDocumentLanguage(btn.getAttribute("data-legal-lang"));
       });
     });
 
+    window.addEventListener("ml:langchange", (event) => {
+      syncFromSiteLang(event.detail.lang);
+    });
+
     const params = new URLSearchParams(window.location.search);
-    const initialLang =
-      params.get("lang") === "en" || window.location.hash === "#en" ? "en" : "it";
-    setLanguage(initialLang);
+    if (params.get("lang") === "en" || window.location.hash === "#en") {
+      syncFromSiteLang("en");
+    } else if (params.get("lang") === "es") {
+      syncFromSiteLang("es");
+    } else {
+      const siteLang = window.ML_I18N ? window.ML_I18N.getLang() : "it";
+      syncFromSiteLang(siteLang);
+    }
 
     if (progressBar) {
       const updateProgress = () => {

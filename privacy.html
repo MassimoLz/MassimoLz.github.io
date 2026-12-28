@@ -239,18 +239,18 @@
 
             <h3>A) Dati salvati esclusivamente in locale sul tuo dispositivo</h3>
             <p>
-              Per consentire il funzionamento del gioco, l'App salva localmente nella memoria privata del dispositivo, in formato cifrato (AES-256), non accessibile al Titolare né inviato ai propri server:
+              Per consentire il funzionamento del gioco, l'App salva localmente nella memoria privata del dispositivo, in formato cifrato (AES-256 con verifica di integrità HMAC-SHA256), non accessibile al Titolare né inviato ai propri server:
             </p>
             <ul>
               <li>Un nickname di fantasia scelto liberamente dall'utente (nessun dato reale richiesto);</li>
               <li>Progressi di gioco (livelli sbloccati, stelle, migliori tempi, modalità Hardcore, indice locale di bilanciamento difficoltà, valute virtuali interne Oro e Gemme, skin cosmetiche, booster, trofei e tutorial visti);</li>
-              <li>Preferenze dell'app (lingua selezionata, volumi audio, vibrazione aptica), stato di accettazione dell'EULA e un flag booleano anonimo relativo alla fascia di consenso (under 16 / under 13) per evitare di richiedere la verifica ad ogni avvio.</li>
+              <li>Preferenze dell'app (lingua selezionata, volumi audio, vibrazione aptica), stato di accettazione dell'EULA e, per ciascun profilo locale, un flag booleano anonimo relativo alla fascia di consenso (under 16 / under 13) così da isolare in modo sicuro i profili di utenti minori da eventuali altri profili presenti sullo stesso dispositivo.</li>
             </ul>
             <div class="legal-callout">
-              <strong>Verifica dell'età (solo in memoria RAM):</strong> Nella schermata iniziale, l'App richiede l'età esclusivamente per determinare la conformità alle norme UE sul consenso digitale (Art. 8 GDPR, soglia 16 anni). Il controllo viene eseguito unicamente nella memoria volatile (RAM) del dispositivo e il valore inserito viene scartato immediatamente: NON viene mai salvato su disco né trasmesso ad alcun server.
+              <strong>Verifica dell'età (solo in memoria RAM):</strong> Alla creazione di ciascun profilo, l'App richiede l'età esclusivamente per determinare la conformità alle norme UE sul consenso digitale (Art. 8 GDPR, soglia 16 anni) e alla tutela dei minori sotto i 13 anni. Il controllo viene eseguito unicamente nella memoria volatile (RAM) del dispositivo e il valore numerico inserito viene scartato immediatamente: NON viene mai salvato su disco né trasmesso ad alcun server.
             </div>
             <p>
-              Puoi eliminare tutti i dati locali in qualsiasi momento cancellando i dati dell'app dalle impostazioni di Android o disinstallando l'App.
+              Puoi eliminare singoli profili locali direttamente dalla schermata account dell'App (quando sono presenti almeno 2 profili) oppure rimuovere tutti i dati locali in qualsiasi momento cancellando i dati dell'app dalle impostazioni di Android o disinstallando l'App.
             </p>
 
             <h3>B) Dati raccolti da servizi di terze parti — Pubblicità (Google AdMob &amp; UMP)</h3>
@@ -278,7 +278,7 @@
               Per migliorare la stabilità, individuare eventuali arresti anomali (crash) e bilanciare la difficoltà dei livelli, l'App integra Google Firebase Analytics e Google Firebase Crashlytics (Google LLC / Google Ireland Limited).
             </p>
             <div class="legal-callout">
-              <strong>Impostazioni predefinite orientate alla privacy (Privacy-Safe Defaults):</strong> La raccolta dati di Firebase Analytics e Firebase Crashlytics è DISATTIVATA per impostazione predefinita all'avvio dell'App (tutti i segnali Google Consent Mode v2 — <code>analytics_storage</code>, <code>ad_storage</code>, <code>ad_user_data</code>, <code>ad_personalization</code> — partono come <code>"denied"</code>). La raccolta viene attivata SOLO per utenti di età pari o superiore a 16 anni che hanno espresso il proprio consenso tramite il modulo Google UMP (o ove il consenso non sia richiesto fuori da SEE/UK/Svizzera). Per gli utenti under 16 o in caso di consenso negato/revocato, Firebase Analytics e Crashlytics restano disattivati e non inviano dati.
+              <strong>Impostazioni predefinite orientate alla privacy (Privacy-Safe Defaults):</strong> La raccolta dati di Firebase Analytics e Firebase Crashlytics è DISATTIVATA per impostazione predefinita all'avvio dell'App (tutti i segnali Google Consent Mode v2 — <code>analytics_storage</code>, <code>ad_storage</code>, <code>ad_user_data</code>, <code>ad_personalization</code> — partono come <code>"denied"</code>). La raccolta viene attivata SOLO per utenti di età pari o superiore a 16 anni dopo verifica effettiva delle scelte espresse nel modulo Google UMP tramite lo standard IAB TCF v2.2 (o ove il consenso non sia richiesto fuori da SEE/UK/Svizzera). In caso di profilo under 16, consenso negato, consenso revocato o mancata disponibilità dei segnali di consenso (logica fail-closed), Firebase Analytics e Crashlytics restano disattivati e AdMob eroga esclusivamente annunci non personalizzati (NPA).
             </div>
             <p>
               Quando attivi, questi servizi possono raccogliere esclusivamente dati tecnici e di telemetria anonimi (nessun nickname, nessuna età o dato identificativo):
@@ -295,12 +295,23 @@
 
           <section class="legal-section" id="it-permessi">
             <h2>3. Permessi del dispositivo utilizzati</h2>
-            <p>L'App utilizza esclusivamente i seguenti permessi Android:</p>
+            <p>L'App utilizza i seguenti permessi Android principali:</p>
             <ul>
               <li><code>INTERNET</code> e <code>ACCESS_NETWORK_STATE</code>: necessari per caricare gli annunci Google AdMob, il modulo di consenso GDPR/UMP e (previo consenso) inviare dati anonimi di telemetria e crash report a Google Firebase.</li>
               <li><code>VIBRATE</code>: utilizzato per il feedback aptico durante i minigiochi (disattivabile in qualsiasi momento dalle Impostazioni dell'App).</li>
-              <li><code>AD_ID</code> (Android Advertising ID): utilizzato dall'SDK di Google AdMob nel rispetto delle preferenze di consenso dell'utente.</li>
+              <li><code>com.google.android.gms.permission.AD_ID</code> (Android Advertising ID): utilizzato dall'SDK di Google AdMob nel rispetto delle preferenze di consenso.</li>
             </ul>
+            <p>
+              Inoltre, gli SDK ufficiali di Google (Google Mobile Ads / AdMob, Firebase, AndroidX / Play Services) dichiarano automaticamente nel manifest Android alcuni permessi tecnici di sistema:
+            </p>
+            <ul>
+              <li><code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code> e <code>BIND_GET_INSTALL_REFERRER_SERVICE</code>: usati dagli SDK Google per attribuzione e misurazione pubblicitaria/analytics conforme alle scelte di consenso;</li>
+              <li><code>WAKE_LOCK</code> e <code>FOREGROUND_SERVICE</code>: usati dai componenti di sistema AndroidX / Google Play Services per il corretto completamento di operazioni in background dell'SDK;</li>
+              <li><code>READ_BASIC_PHONE_STATE</code>: permesso tecnico di base (non dà accesso a numero di telefono, rubrica, IMEI né registro chiamate) usato dai componenti di rete e audio/annunci per gestire la qualità di connessione e le interruzioni audio.</li>
+            </ul>
+            <div class="legal-callout">
+              L'App non richiede né accede mai a fotocamera, microfono, rubrica, SMS, file personali o posizione GPS precisa.
+            </div>
           </section>
 
           <section class="legal-section" id="it-base-giuridica">
@@ -391,10 +402,10 @@
 
             <h3>A) Local-only game data (stored exclusively on your device)</h3>
             <p>
-              The App stores your chosen display nickname, game progress (levels, stars, best times, Hardcore progress, local adaptive difficulty index, virtual Gold/Gems, cosmetic skins, boosters, trophies), app preferences (language, audio, haptics), EULA acceptance status, and an anonymous boolean compliance flag (under 16 / under 13) solely in encrypted local storage (AES-256) on your device. We never access or receive this local database. You may erase it anytime by clearing app data or uninstalling.
+              The App stores your chosen display nickname, game progress (levels, stars, best times, Hardcore progress, local adaptive difficulty index, virtual Gold/Gems, cosmetic skins, boosters, trophies), app preferences (language, audio, haptics), EULA acceptance status, and — per local profile — an anonymous boolean compliance flag (under 16 / under 13) solely in encrypted local storage (AES-256 with HMAC-SHA256 integrity verification) on your device so child profiles stay strictly isolated from adult profiles on the same device. We never access or receive this local database. You may delete individual local profiles inside the App (when at least 2 profiles exist) or erase all local data anytime by clearing app data or uninstalling.
             </p>
             <div class="legal-callout">
-              <strong>Age Check (RAM-Only):</strong> On the initial screen, the App asks for your age solely to determine eligibility for personalized ad and analytics consent under EU GDPR (age 16 threshold). The age check runs strictly in volatile memory (RAM) and the entered value is discarded immediately — it is NEVER stored on disk or transmitted.
+              <strong>Age Check (RAM-Only):</strong> When creating each profile, the App asks for your age solely to determine eligibility for personalized ad and analytics consent under EU GDPR (age 16 threshold) and child-directed protection (under 13). The age check runs strictly in volatile memory (RAM) and the entered number is discarded immediately — it is NEVER stored on disk or transmitted.
             </div>
 
             <h3>B) Third-party advertising data (Google AdMob &amp; Google UMP)</h3>
@@ -417,7 +428,7 @@
               To improve app stability, diagnose crashes, and balance level difficulty, the App integrates Google Firebase Analytics and Google Firebase Crashlytics (Google LLC / Google Ireland Limited).
             </p>
             <div class="legal-callout">
-              <strong>Privacy-Safe Defaults &amp; Consent Mode v2:</strong> Firebase Analytics and Crashlytics collection start DISABLED by default at app launch (all Google Consent Mode v2 signals — <code>analytics_storage</code>, <code>ad_storage</code>, <code>ad_user_data</code>, <code>ad_personalization</code> — default to <code>"denied"</code>). Collection is enabled ONLY for users aged 16+ who grant consent via Google UMP (or where consent is not required outside EEA/UK/Switzerland). For users under 16 or users who decline/withdraw consent, Firebase Analytics and Crashlytics remain disabled.
+              <strong>Privacy-Safe Defaults &amp; Consent Mode v2:</strong> Firebase Analytics and Crashlytics collection start DISABLED by default at app launch (all Google Consent Mode v2 signals — <code>analytics_storage</code>, <code>ad_storage</code>, <code>ad_user_data</code>, <code>ad_personalization</code> — default to <code>"denied"</code>). Collection is enabled ONLY for users aged 16+ after verifying the actual IAB TCF v2.2 consent signals saved by Google UMP (or where consent is not required outside EEA/UK/Switzerland). For users under 16, or if consent is declined, withdrawn, or unreadable (fail-closed policy), Firebase Analytics and Crashlytics remain disabled and AdMob switches immediately to non-personalized ads (NPA).
             </div>
             <p>
               When enabled, these services collect strictly non-personal technical and gameplay telemetry (no nickname, no age, no personal identifiers):
@@ -434,11 +445,23 @@
 
           <section class="legal-section" id="en-permissions">
             <h2>3. Device permissions</h2>
+            <p>Primary App permissions:</p>
             <ul>
               <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: used to load Google AdMob ads, the GDPR/UMP consent form, and (upon consent) send anonymous analytics and crash reports to Google Firebase.</li>
               <li><code>VIBRATE</code>: used for gameplay haptic feedback (can be disabled in Settings).</li>
-              <li><code>AD_ID</code>: used by Google Mobile Ads SDK according to your consent choices.</li>
+              <li><code>com.google.android.gms.permission.AD_ID</code>: used by Google Mobile Ads SDK according to your consent choices.</li>
             </ul>
+            <p>
+              Additional technical permissions automatically merged by official Google SDKs (Google Mobile Ads / AdMob, Firebase, AndroidX / Play Services):
+            </p>
+            <ul>
+              <li><code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, and <code>BIND_GET_INSTALL_REFERRER_SERVICE</code>: used by Google SDKs for consent-aware ad/analytics measurement and attribution;</li>
+              <li><code>WAKE_LOCK</code> and <code>FOREGROUND_SERVICE</code>: used by AndroidX / Google Play Services components for SDK background tasks;</li>
+              <li><code>READ_BASIC_PHONE_STATE</code>: basic telephony network/call-state permission (does NOT access phone numbers, contacts, IMEI, or call logs) used by network and ad audio components.</li>
+            </ul>
+            <div class="legal-callout">
+              The App never requests or accesses camera, microphone, contacts, SMS, personal files, or precise GPS location.
+            </div>
           </section>
 
           <section class="legal-section" id="en-rights">

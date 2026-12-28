@@ -133,7 +133,7 @@
       "lh.panel3Li3": "Verifica dell'età eseguita esclusivamente in RAM per adeguare gli annunci al GDPR (Art. 8).",
       "lh.legalH2": "Privacy Policy ed EULA di Locksmith Heist",
       "lh.legalP": "Documenti ufficiali allegati all'applicazione, consultabili in versione web (Italiano e Inglese) o come file di testo grezzo.",
-      "lh.privacyUpdated": "Aggiornata: 3 Dicembre 2026",
+      "lh.privacyUpdated": "Aggiornata: 28 Dicembre 2026",
       "lh.privacyH3": "Informativa sulla Privacy (Privacy Policy)",
       "lh.privacyP": "Spiega nel dettaglio quali dati restano in locale sul dispositivo, come operano Google AdMob e Google UMP, quali permessi usa l'app e come esercitare i diritti GDPR.",
       "lh.eulaVersion": "Versione 1.0",
@@ -189,7 +189,7 @@
 
       // Legal pages (Privacy & EULA)
       "legal.privacyH1": "Informativa sulla Privacy",
-      "legal.privacyDate": "Ultimo aggiornamento: 3 Dicembre 2026",
+      "legal.privacyDate": "Ultimo aggiornamento: 28 Dicembre 2026",
       "legal.eulaH1": "Contratto di Licenza (EULA)",
       "legal.eulaDate": "Ultimo aggiornamento: 11 Dicembre 2026",
       "legal.versionTxt": "Versione .txt",
@@ -320,7 +320,7 @@
       "lh.panel3Li3": "In-RAM age verification to configure ads in compliance with EU GDPR (Article 8).",
       "lh.legalH2": "Locksmith Heist Privacy Policy & EULA",
       "lh.legalP": "Official legal documents attached to the app, readable as web pages (Italian & English) or as raw text files.",
-      "lh.privacyUpdated": "Updated: December 3, 2026",
+      "lh.privacyUpdated": "Updated: December 28, 2026",
       "lh.privacyH3": "Privacy Policy",
       "lh.privacyP": "Explains which data stays locally on your device, how Google AdMob and Google UMP work, device permissions, and your GDPR / CCPA rights.",
       "lh.eulaVersion": "Version 1.0",
@@ -374,7 +374,7 @@
       "tk.goRepo": "Visit repository",
 
       "legal.privacyH1": "Privacy Policy",
-      "legal.privacyDate": "Last updated: December 3, 2026",
+      "legal.privacyDate": "Last updated: December 28, 2026",
       "legal.eulaH1": "End-User License Agreement (EULA)",
       "legal.eulaDate": "Last updated: December 11, 2026",
       "legal.versionTxt": "Raw .txt",
@@ -505,7 +505,7 @@
       "lh.panel3Li3": "Verificación de edad exclusivamente en RAM para adaptar los anuncios al GDPR (Art. 8).",
       "lh.legalH2": "Política de Privacidad y EULA de Locksmith Heist",
       "lh.legalP": "Documentos legales oficiales adjuntos a la aplicación, disponibles en formato web (italiano e inglés) o como archivo de texto plano.",
-      "lh.privacyUpdated": "Actualizada: 3 de diciembre de 2026",
+      "lh.privacyUpdated": "Actualizada: 28 de diciembre de 2026",
       "lh.privacyH3": "Política de Privacidad (Privacy Policy)",
       "lh.privacyP": "Detalla qué datos permanecen en local, cómo funcionan Google AdMob y Google UMP, los permisos usados y tus derechos bajo GDPR / CCPA.",
       "lh.eulaVersion": "Versión 1.0",
@@ -559,7 +559,7 @@
       "tk.goRepo": "Ir al repositorio",
 
       "legal.privacyH1": "Política de Privacidad",
-      "legal.privacyDate": "Última actualización: 3 de diciembre de 2026",
+      "legal.privacyDate": "Última actualización: 28 de diciembre de 2026",
       "legal.eulaH1": "Acuerdo de Licencia (EULA)",
       "legal.eulaDate": "Última actualización: 11 de diciembre de 2026",
       "legal.versionTxt": "Archivo .txt",

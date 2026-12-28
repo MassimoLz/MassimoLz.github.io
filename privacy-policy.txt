@@ -7,7 +7,7 @@
 ********************************************************************************
 
 INFORMATIVA SULLA PRIVACY DI "LOCKSMITH HEIST"
-Ultimo aggiornamento: 3 Dicembre 2026
+Ultimo aggiornamento: 28 Dicembre 2026
 
 La presente Informativa sulla Privacy descrive come l'applicazione mobile
 "Locksmith Heist" (di seguito l'"App"), sviluppata e distribuita da
@@ -22,32 +22,43 @@ Titolare del trattamento: Massimo Liuzzi
 Paese: Italia
 Email di contatto per richieste sulla privacy: massimoliuzzi2000@gmail.com
 Sito web: https://massimolz.github.io/
+Privacy Policy online: https://massimolz.github.io/privacy.html
+EULA online: https://massimolz.github.io/eula.html
 
 --------------------------------------------------------------------------------
 2. QUALI DATI VENGONO RACCOLTI E DOVE VENGONO SALVATI
 --------------------------------------------------------------------------------
 L'App non dispone di server propri, non richiede registrazione online, non
-raccoglie indirizzi email, numeri di telefono, posizione GPS precisa, foto,
-contatti o microfono, e non prevede acquisti in-app (pagamenti).
+raccoglie indirizzi email, numeri di telefono, nomi reali, posizione GPS
+precisa, foto, contatti o microfono, e non prevede acquisti in-app (pagamenti).
 
 A) Dati salvati ESCLUSIVAMENTE in locale sul tuo dispositivo:
    Per consentire il funzionamento del gioco, l'App salva localmente nella
-   memoria privata del dispositivo (non accessibile al Titolare né inviata via
-   Internet):
+   memoria privata del dispositivo, in formato cifrato (AES-256), non
+   accessibile al Titolare né inviato ai propri server:
    - Un nickname di fantasia scelto liberamente dall'utente (nessun dato reale
      richiesto);
    - Progressi di gioco (livelli sbloccati, stelle, migliori tempi, modalità
-     Hardcore, valute virtuali interne Oro e Gemme, skin cosmetiche, booster,
-     trofei e tutorial visualizzati);
-   - Preferenze dell'app (lingua selezionata, volumi audio, vibrazione aptica).
+     Hardcore, indice locale di bilanciamento difficoltà, valute virtuali
+     interne Oro e Gemme, skin cosmetiche, booster, trofei e tutorial visti);
+   - Preferenze dell'app (lingua selezionata, volumi audio, vibrazione aptica),
+     stato di accettazione dell'EULA e un flag booleano anonimo relativo alla
+     fascia di consenso (under 16 / under 13) per evitare di richiedere la
+     verifica ad ogni avvio.
 
-   Questi dati rimangono esclusivamente sul tuo dispositivo e non vengono mai
-   trasmessi a server esterni. Puoi eliminarli in qualsiasi momento cancellando
-   i dati dell'app dalle impostazioni di Android o disinstallando l'App.
+   Verifica dell'età (solo in memoria RAM):
+   Nella schermata iniziale, l'App richiede l'età esclusivamente per determinare
+   la conformità alle norme UE sul consenso digitale (Art. 8 GDPR, soglia 16
+   anni). Il controllo viene eseguito unicamente nella memoria volatile (RAM)
+   del dispositivo e il valore inserito viene scartato immediatamente: NON viene
+   mai salvato su disco né trasmesso ad alcun server.
 
-B) Dati raccolti da servizi di terze parti (Pubblicità — Google AdMob):
+   Puoi eliminare tutti i dati locali in qualsiasi momento cancellando i dati
+   dell'app dalle impostazioni di Android o disinstallando l'App.
+
+B) Dati raccolti da servizi di terze parti — Pubblicità (Google AdMob & UMP):
    L'App è gratuita e finanziata tramite annunci pubblicitari (video con premio
-   facoltativi e annunci interstiziali) gestiti tramite il servizio Google AdMob
+   facoltativi e annunci interstiziali) gestiti tramite Google AdMob
    (Google LLC / Google Ireland Limited) e Google User Messaging Platform (UMP).
 
    Per erogare annunci pertinenti o non personalizzati, limitare la frequenza
@@ -70,12 +81,42 @@ B) Dati raccolti da servizi di terze parti (Pubblicità — Google AdMob):
    - Partner tecnologici pubblicitari di Google:
      https://support.google.com/admob/answer/9012903
 
+C) Statistiche anonime e diagnostica crash (Google Firebase Analytics &
+   Firebase Crashlytics):
+   Per migliorare la stabilità, individuare eventuali arresti anomali (crash) e
+   bilanciare la difficoltà dei livelli, l'App integra Google Firebase Analytics
+   e Google Firebase Crashlytics (Google LLC / Google Ireland Limited).
+
+   Impostazioni predefinite orientate alla privacy (Privacy-Safe Defaults):
+   La raccolta dati di Firebase Analytics e Firebase Crashlytics è DISATTIVATA
+   per impostazione predefinita all'avvio dell'App (tutti i segnali Google
+   Consent Mode v2 — analytics_storage, ad_storage, ad_user_data,
+   ad_personalization — partono come "denied").
+   La raccolta viene attivata SOLO per utenti di età pari o superiore a 16 anni
+   che hanno espresso il proprio consenso tramite il modulo Google UMP (o ove il
+   consenso non sia richiesto fuori da SEE/UK/Svizzera). Per gli utenti under 16
+   o in caso di consenso negato/revocato, Firebase Analytics e Crashlytics
+   restano disattivati e non inviano dati.
+
+   Quando attivi, questi servizi possono raccogliere esclusivamente dati tecnici
+   e di telemetria anonimi (nessun nickname, nessuna età o dato identificativo):
+   - Eventi di gioco anonimi (avvio livello, completamento livello, sconfitta,
+     utilizzo facoltativo dei video con premio, numero livello, modalità
+     normale/Hardcore, stelle ottenute, indice numerico di bilanciamento);
+   - Log di arresto anomalo (crash logs), stack trace tecnici, modello del
+     dispositivo, versione Android, lingua e versione dell'App;
+   - Identificatori tecnici dell'istanza dell'app generati da Firebase.
+
+   Informativa sulla privacy e sicurezza di Firebase:
+   https://firebase.google.com/support/privacy
+
 --------------------------------------------------------------------------------
 3. PERMESSI DEL DISPOSITIVO UTILIZZATI
 --------------------------------------------------------------------------------
 L'App utilizza esclusivamente i seguenti permessi Android:
-- INTERNET e ACCESS_NETWORK_STATE: necessari unicamente per caricare gli annunci
-  Google AdMob e il modulo di consenso GDPR/UMP.
+- INTERNET e ACCESS_NETWORK_STATE: necessari per caricare gli annunci Google
+  AdMob, il modulo di consenso GDPR/UMP e (previo consenso) inviare dati
+  anonimi di telemetria e crash report a Google Firebase.
 - VIBRATE: utilizzato per il feedback aptico durante i minigiochi (disattivabile
   in qualsiasi momento dalle Impostazioni dell'App).
 - AD_ID (Android Advertising ID): utilizzato dall'SDK di Google AdMob nel
@@ -86,10 +127,10 @@ L'App utilizza esclusivamente i seguenti permessi Android:
 --------------------------------------------------------------------------------
 - Salvataggio locale dei progressi di gioco: esecuzione del servizio richiesto
   dall'utente (Art. 6, par. 1, lett. b GDPR), trattato esclusivamente in locale.
-- Annunci personalizzati, accesso a identificatori pubblicitari e misurazione
-  avanzata (ove applicabile in SEE/UK/Svizzera): consenso esplicito dell'utente
-  (Art. 6, par. 1, lett. a GDPR), raccolto tramite Google User Messaging Platform
-  (UMP) al primo avvio dell'App.
+- Annunci personalizzati, Google Consent Mode v2, statistiche Firebase Analytics
+  e diagnostica Firebase Crashlytics (in SEE/UK/Svizzera): consenso esplicito
+  dell'utente (Art. 6, par. 1, lett. a GDPR), raccolto tramite Google User
+  Messaging Platform (UMP) al primo avvio dell'App.
 - Annunci non personalizzati, sicurezza tecnica e prevenzione frodi: legittimo
   interesse o consenso secondo le preferenze espresse nel modulo UMP.
 
@@ -97,11 +138,18 @@ L'App utilizza esclusivamente i seguenti permessi Android:
 5. GESTIONE E REVOCA DEL CONSENSO (GDPR / OPZIONI PRIVACY)
 --------------------------------------------------------------------------------
 Se ti trovi nello Spazio Economico Europeo (SEE), nel Regno Unito o in Svizzera:
-- Al primo avvio dell'App ti verrà mostrato il banner di consenso certificato
-  Google UMP per scegliere liberamente se accettare o rifiutare gli annunci
-  personalizzati.
-- Puoi modificare o revocare il tuo consenso in qualsiasi momento aprendo
-  l'App -> Impostazioni -> "PRIVACY & CONSENSO ANNUNCI".
+- Per gli utenti di età pari o superiore a 16 anni: al primo avvio (dopo la
+  verifica in RAM) viene mostrato il banner di consenso certificato Google UMP
+  per scegliere liberamente se accettare o rifiutare il consenso.
+  Puoi modificare o revocare il tuo consenso in qualsiasi momento aprendo
+  l'App -> Impostazioni -> "PRIVACY & CONSENSO ANNUNCI" (la revoca disattiva
+  immediatamente anche la raccolta di Firebase Analytics e Crashlytics).
+- Per gli utenti di età inferiore a 16 anni: gli annunci personalizzati,
+  Firebase Analytics e Firebase Crashlytics restano disattivati automaticamente
+  e l'App mostra esclusivamente annunci non personalizzati tramite i parametri
+  ufficiali Google AdMob (Tag for Under Age of Consent / TFUA e flag NPA; per
+  gli utenti sotto i 13 anni anche Tag for Child-Directed Treatment / TFCD e
+  classificazione contenuti massima "G").
 - Puoi inoltre reimpostare o eliminare l'ID pubblicitario del tuo dispositivo
   dalle impostazioni di Android:
   Impostazioni -> Google -> Annunci (oppure Impostazioni -> Privacy -> Annunci).
@@ -111,10 +159,11 @@ Se ti trovi nello Spazio Economico Europeo (SEE), nel Regno Unito o in Svizzera:
 --------------------------------------------------------------------------------
 - I dati di gioco locali restano sul dispositivo fino alla cancellazione dei
   dati dell'app o alla disinstallazione da parte dell'utente.
-- Per i dati trattati da Google AdMob, i tempi di conservazione e gli eventuali
-  trasferimenti verso Paesi extra-UE (es. Stati Uniti, tutelati da Data Privacy
-  Framework UE-USA e Clausole Contrattuali Standard) sono disciplinati dalle
-  norme sulla privacy di Google.
+- Per i dati trattati da Google AdMob e Google Firebase (Analytics e
+  Crashlytics), i tempi di conservazione e gli eventuali trasferimenti verso
+  Paesi extra-UE (es. Stati Uniti, tutelati da Data Privacy Framework UE-USA e
+  Clausole Contrattuali Standard) sono disciplinati dalle norme sulla privacy
+  di Google e Firebase.
 
 --------------------------------------------------------------------------------
 7. PRIVACY DEI MINORI
@@ -139,9 +188,10 @@ In base al GDPR hai il diritto di:
   (in Italia: https://www.garanteprivacy.it).
 
 Poiché il Titolare non archivia alcun dato personale su propri server, puoi
-eliminare subito i dati locali disinstallando l'App e gestire i dati relativi
-agli annunci tramite le opzioni privacy di Google e dell'App. Per qualsiasi
-richiesta puoi scrivere a: massimoliuzzi2000@gmail.com.
+eliminare subito i dati locali disinstallando l'App e gestire/revocare il
+consenso relativo ad annunci, statistiche e diagnostica tramite le opzioni
+privacy dell'App e di Google. Per qualsiasi richiesta scrivi a:
+massimoliuzzi2000@gmail.com.
 
 --------------------------------------------------------------------------------
 9. MODIFICHE A QUESTA INFORMATIVA
@@ -157,7 +207,7 @@ indicherà sempre la versione più recente.
 ********************************************************************************
 
 PRIVACY POLICY FOR "LOCKSMITH HEIST"
-Last updated: December 3, 2026
+Last updated: December 28, 2026
 
 This Privacy Policy explains how the mobile game "Locksmith Heist" ("the App"),
 developed by Massimo Liuzzi ("we", "us", or "our"), handles user information in
@@ -169,6 +219,8 @@ policies, and applicable US privacy laws (including CCPA/CPRA).
    Country: Italy
    Privacy contact email: massimoliuzzi2000@gmail.com
    Website: https://massimolz.github.io/
+   Online Privacy Policy: https://massimolz.github.io/privacy.html
+   Online EULA: https://massimolz.github.io/eula.html
 
 2. INFORMATION COLLECTED
    We do NOT operate backend servers, do NOT require online accounts, do NOT
@@ -177,10 +229,19 @@ policies, and applicable US privacy laws (including CCPA/CPRA).
 
    A) Local-Only Game Data (Stored Exclusively on Your Device):
       The App stores your chosen display nickname, game progress (levels, stars,
-      best times, Hardcore progress, virtual Gold/Gems, cosmetic skins,
-      boosters, trophies), and app preferences (language, audio, haptics) solely
-      in private local storage on your device. We never access or receive this
-      data. You may erase it anytime by clearing app data or uninstalling.
+      best times, Hardcore progress, local adaptive difficulty index, virtual
+      Gold/Gems, cosmetic skins, boosters, trophies), app preferences (language,
+      audio, haptics), EULA acceptance status, and an anonymous boolean
+      compliance flag (under 16 / under 13) solely in encrypted local storage
+      (AES-256) on your device. We never access or receive this local database.
+      You may erase it anytime by clearing app data or uninstalling.
+
+      Age Check (RAM-Only):
+      On the initial screen, the App asks for your age solely to determine
+      eligibility for personalized ad and analytics consent under EU GDPR (age
+      16 threshold). The age check runs strictly in volatile memory (RAM) and
+      the entered value is discarded immediately — it is NEVER stored on disk
+      or transmitted.
 
    B) Third-Party Advertising Data (Google AdMob & Google UMP):
       The App displays ads (optional rewarded videos and interstitial ads)
@@ -196,22 +257,56 @@ policies, and applicable US privacy laws (including CCPA/CPRA).
       How Google uses data from partner apps:
       https://policies.google.com/technologies/partner-sites
 
+   C) Anonymous Analytics & Crash Diagnostics (Google Firebase Analytics &
+      Firebase Crashlytics):
+      To improve app stability, diagnose crashes, and balance level difficulty,
+      the App integrates Google Firebase Analytics and Google Firebase
+      Crashlytics (Google LLC / Google Ireland Limited).
+
+      Privacy-Safe Defaults & Consent Mode v2:
+      Firebase Analytics and Crashlytics collection start DISABLED by default
+      at app launch (all Google Consent Mode v2 signals — analytics_storage,
+      ad_storage, ad_user_data, ad_personalization — default to "denied").
+      Collection is enabled ONLY for users aged 16+ who grant consent via
+      Google UMP (or where consent is not required outside EEA/UK/Switzerland).
+      For users under 16 or users who decline/withdraw consent, Firebase
+      Analytics and Crashlytics remain disabled.
+
+      When enabled, these services collect strictly non-personal technical and
+      gameplay telemetry (no nickname, no age, no personal identifiers):
+      - Anonymous gameplay events (level start, level complete, level fail,
+        optional rewarded ad completions, level ID, normal/Hardcore mode,
+        stars earned, numeric difficulty balance score);
+      - Crash logs, stack traces, device model, Android OS version, language,
+        and app version;
+      - Firebase app-instance technical identifiers.
+
+      Firebase Privacy & Security Policy:
+      https://firebase.google.com/support/privacy
+
 3. DEVICE PERMISSIONS
-   - INTERNET & ACCESS_NETWORK_STATE: used solely to load Google AdMob ads and
-     the GDPR/UMP consent form.
+   - INTERNET & ACCESS_NETWORK_STATE: used to load Google AdMob ads, the
+     GDPR/UMP consent form, and (upon consent) send anonymous analytics and
+     crash reports to Google Firebase.
    - VIBRATE: used for gameplay haptic feedback (can be disabled in Settings).
    - AD_ID: used by Google Mobile Ads SDK according to your consent choices.
 
 4. CONSENT, OPT-OUT & YOUR PRIVACY RIGHTS (GDPR / CCPA)
-   - EEA/UK/Switzerland users: You can choose personalized or non-personalized
-     ads via the Google UMP dialog at launch and update or withdraw your consent
-     anytime via App Settings -> "AD PRIVACY & CONSENT".
+   - Users aged 16+ (EEA/UK/Switzerland): You can manage your consent via the
+     Google UMP dialog at launch and update or withdraw consent anytime via App
+     Settings -> "AD PRIVACY & CONSENT" (withdrawing consent also disables
+     Firebase Analytics and Crashlytics collection).
+   - Users under 16: Personalized ads, Firebase Analytics, and Firebase
+     Crashlytics are automatically disabled, and the App serves strictly
+     non-personalized ads using official Google AdMob flags (Tag for Under Age
+     of Consent / TFUA and NPA; for users under 13, also Tag for Child-Directed
+     Treatment / TFCD and max ad content rating "G").
    - Android System Opt-Out: You can reset or delete your Advertising ID in
      Android Settings -> Google -> Ads (or Privacy -> Ads).
    - California residents (CCPA/CPRA): We do not sell personal information to
-     third parties for monetary value. You may limit ad tracking using the
-     consent controls and Android system settings described above, and contact
-     us at massimoliuzzi2000@gmail.com with any privacy inquiries.
+     third parties for monetary value. You may limit ad tracking and analytics
+     using the consent controls and Android system settings described above,
+     and contact us at massimoliuzzi2000@gmail.com with any privacy inquiries.
 
 5. CHILDREN'S PRIVACY
    The App is not directed to children under the age of 13 (or the minimum

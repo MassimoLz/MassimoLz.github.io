@@ -1,68 +1,7 @@
 /**
- * projects.js — Filtri catalogo home, tab funzionalità Locksmith Heist e anteprima interattiva Taskly
+ * projects.js — Modale Scheda tecnica (Locksmith Heist) e anteprima interattiva calendario (Taskly)
  */
 (function () {
-  function initProjectFilters() {
-    const buttons = document.querySelectorAll("[data-filter]");
-    const cards = document.querySelectorAll("[data-category]");
-    if (!buttons.length || !cards.length) return;
-
-    buttons.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const filter = btn.getAttribute("data-filter");
-
-        buttons.forEach((b) => {
-          b.setAttribute("aria-pressed", String(b === btn));
-        });
-
-        cards.forEach((card) => {
-          const category = card.getAttribute("data-category");
-          const visible = filter === "all" || category === filter;
-          card.hidden = !visible;
-        });
-      });
-    });
-  }
-
-  function initFeatureTabs() {
-    const tablist = document.querySelector('[role="tablist"][data-feature-tabs]');
-    if (!tablist) return;
-
-    const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
-    const panels = tabs
-      .map((tab) => document.getElementById(tab.getAttribute("aria-controls")))
-      .filter(Boolean);
-
-    function selectTab(targetTab, focusTab) {
-      tabs.forEach((tab, index) => {
-        const selected = tab === targetTab;
-        tab.setAttribute("aria-selected", String(selected));
-        tab.setAttribute("tabindex", selected ? "0" : "-1");
-        if (panels[index]) {
-          panels[index].hidden = !selected;
-        }
-      });
-
-      if (focusTab) {
-        targetTab.focus();
-      }
-    }
-
-    tabs.forEach((tab, idx) => {
-      tab.addEventListener("click", () => selectTab(tab, false));
-
-      tab.addEventListener("keydown", (event) => {
-        if (event.key === "ArrowDown" || event.key === "ArrowRight") {
-          event.preventDefault();
-          selectTab(tabs[(idx + 1) % tabs.length], true);
-        } else if (event.key === "ArrowUp" || event.key === "ArrowLeft") {
-          event.preventDefault();
-          selectTab(tabs[(idx - 1 + tabs.length) % tabs.length], true);
-        }
-      });
-    });
-  }
-
   function initTasklyPreview() {
     const root = document.querySelector("[data-taskly-preview]");
     if (!root) return;
@@ -112,7 +51,7 @@
           "21": {
             label: "Lunedì 21 Dicembre",
             tasks: [
-              { id: "t-21-1", text: "Chiusura obiettivi di dicembre", tag: "Pianificazione" }
+              { id: "t-21-1", text: "Chiusura obiettivi di dicembre", tag: "Piano" }
             ]
           }
         }
@@ -145,7 +84,7 @@
           "21": {
             label: "Monday, December 21",
             tasks: [
-              { id: "t-21-1", text: "Wrap up December goals", tag: "Planning" }
+              { id: "t-21-1", text: "Wrap up December goals", tag: "Plan" }
             ]
           }
         }
@@ -309,8 +248,6 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    initProjectFilters();
-    initFeatureTabs();
     initTasklyPreview();
     initModals();
   });

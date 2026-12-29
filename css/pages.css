@@ -1,19 +1,13 @@
 /* ==========================================================================
-   HOME HERO
+   HOMEPAGE — HERO ASCIUTTA, ELENCO PROGETTI EDITORIALE, CONFORMITÀ COMPATTA
    ========================================================================== */
 
 .hero {
-  padding-block: clamp(56px, 9vh, 108px) clamp(56px, 8vh, 96px);
+  padding-block: clamp(56px, 9vh, 96px) clamp(48px, 7vh, 72px);
 }
 
-.hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
-  gap: var(--s-7);
-  align-items: center;
-}
-
-.hero-copy {
+.hero-inner {
+  max-width: 760px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -22,198 +16,36 @@
 
 .hero-lead {
   font-size: var(--t-lead);
-  color: var(--ink-secondary);
-  max-width: 52ch;
-}
-
-.hero-facts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--s-5);
-  padding-top: var(--s-4);
-  border-top: 1px solid var(--border-hairline);
-  width: 100%;
-}
-
-.fact-item {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.fact-value {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--ink-primary);
-  font-variant-numeric: tabular-nums;
-}
-
-.fact-label {
-  font-size: var(--t-label);
+  line-height: 1.55;
   color: var(--ink-muted);
+  max-width: 56ch;
 }
 
-/* Pannello riepilogo studio nell'hero */
-.studio-panel {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-hairline);
-  border-radius: var(--r-lg);
-  padding: var(--s-5);
-  box-shadow: var(--shadow-md);
-  display: flex;
-  flex-direction: column;
-  gap: var(--s-4);
+/* Lista progetti strutturata con linee 1px (zero card gonfie) */
+.project-rows {
+  border-top: 1px solid var(--rule);
 }
 
-.studio-panel-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-bottom: var(--s-3);
-  border-bottom: 1px solid var(--border-hairline);
-  font-size: var(--t-label);
-  color: var(--ink-muted);
-  font-family: var(--font-mono);
-}
-
-.studio-mini-list {
-  display: flex;
-  flex-direction: column;
-  gap: var(--s-3);
-}
-
-.studio-mini-item {
-  display: flex;
-  align-items: center;
-  gap: var(--s-4);
-  padding: var(--s-3);
-  border-radius: var(--r-md);
-  border: 1px solid var(--border-hairline);
-  background-color: var(--bg-subtle);
-  text-decoration: none;
-  transition: border-color var(--dur-fast) ease, transform var(--dur-fast) var(--ease-out), background-color var(--dur-fast) ease;
-}
-
-.studio-mini-item:hover {
-  border-color: var(--accent-border);
-  background-color: var(--bg-elevated);
-  transform: translateY(-2px);
-}
-
-.mini-icon {
-  width: 52px;
-  height: 52px;
-  border-radius: 12px;
-  overflow: hidden;
-  flex-shrink: 0;
-  box-shadow: var(--shadow-sm);
-}
-
-.mini-icon img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.mini-info {
-  flex: 1;
-  min-width: 0;
-}
-
-.mini-info strong {
-  display: block;
-  font-size: 0.98rem;
-  color: var(--ink-primary);
-}
-
-.mini-info span {
-  display: block;
-  font-size: var(--t-label);
-  color: var(--ink-muted);
-}
-
-.mini-arrow {
-  color: var(--ink-muted);
-  flex-shrink: 0;
-  transition: transform var(--dur-fast) var(--ease-out), color var(--dur-fast) ease;
-}
-
-.studio-mini-item:hover .mini-arrow {
-  color: var(--accent);
-  transform: translate(2px, -2px);
-}
-
-/* ==========================================================================
-   HOME — FILTRI E GRIGLIA PROGETTI
-   ========================================================================== */
-
-.filter-bar {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: var(--s-2);
-  padding: 4px;
-  border-radius: var(--r-md);
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-hairline);
-}
-
-.filter-btn {
-  min-height: 40px;
-  padding: 0 16px;
-  border-radius: var(--r-sm);
-  border: 1px solid transparent;
-  background: transparent;
-  color: var(--ink-muted);
-  font-family: inherit;
-  font-size: var(--t-small);
-  font-weight: 600;
-  cursor: pointer;
-  transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease;
-}
-
-.filter-btn:hover {
-  color: var(--ink-primary);
-}
-
-.filter-btn[aria-pressed="true"] {
-  background-color: var(--accent);
-  color: var(--accent-ink);
-}
-
-.projects-grid {
+.project-row {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: 44px 72px minmax(0, 1fr) auto;
   gap: var(--s-5);
+  align-items: center;
+  padding-block: var(--s-6);
+  border-bottom: 1px solid var(--rule);
+  transition: background-color var(--dur) var(--ease);
 }
 
-.project-card {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-hairline);
-  border-radius: var(--r-lg);
-  padding: var(--s-6);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: var(--s-5);
-  box-shadow: var(--shadow-sm);
-  transition: border-color var(--dur-base) ease, transform var(--dur-base) var(--ease-out), box-shadow var(--dur-base) ease;
+.project-row:hover {
+  background-color: var(--surface);
+  margin-inline: calc(var(--s-4) * -1);
+  padding-inline: var(--s-4);
 }
 
-.project-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--border-strong);
-  box-shadow: var(--shadow-md);
-}
-
-.project-card[hidden] {
-  display: none;
-}
-
-.project-card-top {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: var(--s-4);
+.project-index {
+  font-family: var(--font-mono);
+  font-size: var(--t-mono);
+  color: var(--ink-muted);
 }
 
 .project-icon {
@@ -221,7 +53,8 @@
   height: 72px;
   border-radius: 16px;
   overflow: hidden;
-  box-shadow: var(--shadow-icon);
+  border: 1px solid var(--rule);
+  background-color: var(--bg);
   flex-shrink: 0;
 }
 
@@ -231,134 +64,237 @@
   object-fit: cover;
 }
 
-.project-card-body {
+.project-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.project-title-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s-3);
+}
+
+.project-title-line h3 {
+  font-size: clamp(1.3rem, 1.8vw, 1.55rem);
+  font-weight: 600;
+}
+
+.project-meta {
+  font-family: var(--font-mono);
+  font-size: var(--t-mono);
+  color: var(--ink-muted);
+}
+
+.project-desc {
+  max-width: 58ch;
+  font-size: 0.96rem;
+}
+
+.project-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.project-sublinks {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  font-size: var(--t-small);
+}
+
+/* Banda compatta conformità e contatti (righe chiave-valore) */
+.compliance-list {
+  border-top: 1px solid var(--rule);
+}
+
+.compliance-row {
+  display: grid;
+  grid-template-columns: minmax(160px, 240px) minmax(0, 1fr) auto;
+  gap: var(--s-4);
+  align-items: baseline;
+  padding-block: 16px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.compliance-label {
+  font-family: var(--font-mono);
+  font-size: var(--t-mono);
+  color: var(--ink-muted);
+}
+
+.compliance-value {
+  font-size: var(--t-small);
+  color: var(--ink);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.compliance-value code {
+  font-size: 0.8125rem;
+}
+
+.compliance-action {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  justify-content: flex-end;
+}
+
+/* ==========================================================================
+   SCHEDE PROGETTO (Locksmith Heist & Taskly)
+   ========================================================================== */
+
+.product-hero {
+  padding-block: var(--s-7) var(--s-7);
+}
+
+.product-head {
+  display: flex;
+  align-items: center;
+  gap: var(--s-5);
+  margin-bottom: var(--s-5);
+}
+
+.product-icon {
+  width: 84px;
+  height: 84px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  flex-shrink: 0;
+}
+
+.product-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-lead {
+  font-size: var(--t-lead);
+  line-height: 1.58;
+  color: var(--ink-muted);
+  max-width: 62ch;
+  margin-bottom: var(--s-5);
+}
+
+.spec-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-5);
+  margin-top: var(--s-6);
+  padding-top: var(--s-5);
+  border-top: 1px solid var(--rule);
+  max-width: 880px;
+}
+
+.spec-cell span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: var(--t-mono);
+  color: var(--ink-muted);
+}
+
+.spec-cell strong {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Griglia editoriale a 3 colonne con linee 1px */
+.editorial-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.editorial-col {
+  padding: var(--s-5) var(--s-5) var(--s-5) 0;
+  border-right: 1px solid var(--rule);
   display: flex;
   flex-direction: column;
   gap: var(--s-3);
 }
 
-.project-card-body h3 {
-  font-size: 1.4rem;
+.editorial-col + .editorial-col {
+  padding-left: var(--s-5);
 }
 
-.project-card-body p {
-  font-size: 0.96rem;
+.editorial-col:last-child {
+  border-right: 0;
+  padding-right: 0;
 }
 
-.project-tags {
+.editorial-col .kicker {
+  color: var(--accent);
+}
+
+.editorial-col p {
+  font-size: 0.95rem;
+}
+
+.editorial-list {
+  list-style: none;
+  padding: 0;
   display: flex;
-  flex-wrap: wrap;
-  gap: var(--s-2);
+  flex-direction: column;
+  gap: 8px;
+  font-size: var(--t-small);
+  color: var(--ink-muted);
 }
 
-.project-card-foot {
-  padding-top: var(--s-4);
-  border-top: 1px solid var(--border-hairline);
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--s-3);
+.editorial-list li {
+  padding-left: 14px;
+  position: relative;
 }
 
-.doc-quick-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--s-3);
+.editorial-list li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--ink-muted);
 }
 
-/* ==========================================================================
-   HOME — CONFORMITÀ, APP-ADS.TXT E SUPPORTO
-   ========================================================================== */
-
-.compliance-grid {
+/* Documenti legali allegati (Locksmith Heist) */
+.legal-pair {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--s-5);
+  gap: var(--s-6);
+  border-top: 1px solid var(--rule);
+  padding-top: var(--s-6);
 }
 
-.card {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-hairline);
-  border-radius: var(--r-lg);
-  padding: var(--s-6);
+.legal-item {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: var(--s-4);
-}
-
-.card h3 {
-  margin-bottom: var(--s-2);
-}
-
-.code-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--s-3);
-  padding: 12px 14px;
+  padding: var(--s-5);
+  background-color: var(--surface);
+  border: 1px solid var(--rule);
   border-radius: var(--r-md);
-  background-color: var(--code-bg);
-  border: 1px solid var(--code-border);
-  color: #E2E8F0;
 }
 
-.code-bar code {
-  overflow-x: auto;
-  white-space: nowrap;
-  font-size: 0.84rem;
-  scrollbar-width: thin;
+.legal-item h3 {
+  margin-bottom: 4px;
 }
 
-.copy-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 36px;
-  padding: 0 12px;
-  border-radius: var(--r-sm);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  background-color: rgba(255, 255, 255, 0.08);
-  color: #F8FAFC;
-  font-family: inherit;
-  font-size: var(--t-label);
-  font-weight: 600;
-  cursor: pointer;
-  flex-shrink: 0;
-  transition: background-color var(--dur-fast) ease, border-color var(--dur-fast) ease;
+.legal-date {
+  margin-bottom: 12px;
+  color: var(--ink-muted);
 }
 
-.copy-btn:hover {
-  background-color: rgba(255, 255, 255, 0.16);
-}
-
-.copy-btn.is-copied {
-  background-color: rgba(16, 185, 129, 0.22);
-  border-color: rgba(52, 211, 153, 0.55);
-  color: #6EE7B7;
-}
-
-/* ==========================================================================
-   PAGINE PROGETTO DEDICATE (Locksmith Heist & Taskly)
-   ========================================================================== */
-
-.project-hero {
-  padding-block: var(--s-7) var(--s-8);
-}
-
-.project-hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
-  gap: var(--s-7);
-  align-items: center;
-}
-
-.project-hero-single {
-  max-width: 780px;
-}
-
-/* Modal pop-up centrato (Scheda tecnica) */
+/* Modal pop-up centrato (Scheda tecnica Locksmith Heist) */
 .modal-backdrop {
   position: fixed;
   inset: 0;
@@ -367,9 +303,7 @@
   align-items: center;
   justify-content: center;
   padding: var(--s-5);
-  background-color: rgba(5, 8, 15, 0.72);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
+  background-color: rgba(20, 20, 19, 0.48);
 }
 
 .modal-backdrop[hidden] {
@@ -378,30 +312,17 @@
 
 .modal-dialog {
   width: 100%;
-  max-width: 500px;
-  max-height: min(88vh, 640px);
+  max-width: 480px;
+  max-height: min(88vh, 620px);
   overflow-y: auto;
   margin: auto;
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-strong);
-  border-radius: var(--r-lg);
+  background-color: var(--bg);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--r-md);
   padding: var(--s-6);
-  box-shadow: 0 24px 64px -16px rgba(0, 0, 0, 0.65);
   display: flex;
   flex-direction: column;
   gap: var(--s-5);
-  animation: modalIn 200ms var(--ease-out) both;
-}
-
-@keyframes modalIn {
-  from {
-    opacity: 0;
-    transform: translateY(10px) scale(0.98);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
 }
 
 .modal-head {
@@ -410,7 +331,7 @@
   justify-content: space-between;
   gap: var(--s-4);
   padding-bottom: var(--s-4);
-  border-bottom: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--rule);
 }
 
 .modal-title-wrap {
@@ -420,10 +341,11 @@
 }
 
 .modal-title-wrap img {
-  width: 36px;
-  height: 36px;
-  border-radius: 9px;
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
   object-fit: cover;
+  border: 1px solid var(--rule);
 }
 
 .modal-close {
@@ -433,285 +355,77 @@
   width: 40px;
   height: 40px;
   border-radius: var(--r-sm);
-  border: 1px solid var(--border-hairline);
-  background-color: var(--bg-subtle);
-  color: var(--ink-primary);
+  border: 1px solid var(--rule);
+  background-color: var(--bg);
+  color: var(--ink);
   cursor: pointer;
-  flex-shrink: 0;
-  transition: border-color var(--dur-fast) ease, background-color var(--dur-fast) ease;
 }
 
 .modal-close:hover {
-  border-color: var(--border-strong);
-  background-color: var(--bg-elevated);
+  background-color: var(--surface);
+  border-color: var(--ink);
 }
 
-.project-identity {
-  display: flex;
-  align-items: center;
-  gap: var(--s-5);
-  margin-bottom: var(--s-5);
-}
-
-.project-hero-icon {
-  width: 92px;
-  height: 92px;
-  border-radius: 20px;
-  overflow: hidden;
-  box-shadow: var(--shadow-icon);
-  flex-shrink: 0;
-}
-
-.project-hero-icon img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.project-hero-actions {
-  margin-top: var(--s-5);
-}
-
-.project-meta-strip {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--s-4);
-  margin-top: var(--s-6);
-  padding-top: var(--s-5);
-  border-top: 1px solid var(--border-hairline);
-}
-
-.meta-cell span {
-  display: block;
-  font-size: var(--t-label);
-  color: var(--ink-muted);
-}
-
-.meta-cell strong {
-  display: block;
-  margin-top: 2px;
-  font-size: 0.96rem;
-  color: var(--ink-primary);
-}
-
-/* Scheda interattiva di stato/dettagli nel lato destro dell'hero progetto */
-.project-side-card {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-hairline);
-  border-radius: var(--r-lg);
-  padding: var(--s-6);
-  box-shadow: var(--shadow-md);
-  display: flex;
-  flex-direction: column;
-  gap: var(--s-4);
-}
-
-.spec-list {
+.spec-table {
   list-style: none;
   padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: var(--s-3);
 }
 
-.spec-list li {
+.spec-table li {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   justify-content: space-between;
-  gap: var(--s-3);
-  padding-bottom: var(--s-3);
-  border-bottom: 1px solid var(--border-hairline);
+  gap: var(--s-4);
+  padding-block: 11px;
+  border-bottom: 1px solid var(--rule);
   font-size: var(--t-small);
 }
 
-.spec-list li:last-child {
-  padding-bottom: 0;
+.spec-table li:last-child {
   border-bottom: 0;
 }
 
-.spec-list span {
+.spec-table span {
+  font-family: var(--font-mono);
+  font-size: var(--t-mono);
   color: var(--ink-muted);
 }
 
-.spec-list strong {
-  color: var(--ink-primary);
+.spec-table strong {
+  color: var(--ink);
+  font-weight: 500;
   text-align: right;
 }
 
-/* Tab interattivi caratteristiche (Locksmith Heist) */
-.feature-shell {
-  display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr);
-  gap: var(--s-5);
-  align-items: start;
-}
-
-.tab-list {
-  display: flex;
-  flex-direction: column;
-  gap: var(--s-2);
-}
-
-.tab-btn {
-  width: 100%;
-  text-align: left;
-  padding: var(--s-4) var(--s-5);
-  border-radius: var(--r-md);
-  border: 1px solid var(--border-hairline);
-  background-color: var(--bg-surface);
-  color: var(--ink-secondary);
-  font-family: inherit;
-  cursor: pointer;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  transition: border-color var(--dur-fast) ease, background-color var(--dur-fast) ease, transform var(--dur-fast) ease;
-}
-
-.tab-btn strong {
-  font-size: 1rem;
-  color: var(--ink-primary);
-}
-
-.tab-btn span {
-  font-size: var(--t-small);
-  color: var(--ink-muted);
-}
-
-.tab-btn:hover {
-  border-color: var(--border-strong);
-}
-
-.tab-btn[aria-selected="true"] {
-  border-color: var(--accent-border);
-  background-color: var(--accent-soft);
-}
-
-.tab-panel {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-hairline);
-  border-radius: var(--r-lg);
-  padding: var(--s-6);
-  display: flex;
-  flex-direction: column;
-  gap: var(--s-4);
-}
-
-.tab-panel[hidden] {
-  display: none;
-}
-
-.bullet-list {
-  list-style: none;
-  padding: 0;
-  display: grid;
-  gap: var(--s-3);
-}
-
-.bullet-list li {
-  position: relative;
-  padding-left: 20px;
-  color: var(--ink-secondary);
-}
-
-.bullet-list li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 10px;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background-color: var(--accent);
-}
-
-/* Sezione Documenti Legali allegati a Locksmith Heist */
-.legal-attach-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--s-5);
-}
-
-.legal-doc-card {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-hairline);
-  border-radius: var(--r-lg);
-  padding: var(--s-6);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: var(--s-5);
-}
-
-.legal-doc-card:hover {
-  border-color: var(--accent-border);
-}
-
-.legal-doc-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--s-2);
-  margin-bottom: var(--s-3);
-}
-
-/* Permessi Android */
-.perms-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--s-4);
-}
-
-.perm-card {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-hairline);
-  border-radius: var(--r-md);
-  padding: var(--s-5);
-  display: flex;
-  flex-direction: column;
-  gap: var(--s-2);
-}
-
-.perm-code {
-  font-family: var(--font-mono);
-  font-size: var(--t-label);
-  color: var(--accent);
-  font-weight: 600;
-}
-
 /* ==========================================================================
-   TASKLY — APP FRAME INTERATTIVO (LIVE HTML UI)
+   TASKLY — ANTEPRIMA CALENDARIO / TASK EDITORIALE CHIARA
    ========================================================================== */
 
 .app-frame {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-strong);
-  border-radius: var(--r-lg);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--r-md);
+  background-color: var(--bg);
   overflow: hidden;
-  box-shadow: var(--shadow-md);
+}
+
+.app-frame-media img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .app-frame-bar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  padding: 12px 18px;
-  background-color: var(--bg-elevated);
-  border-bottom: 1px solid var(--border-hairline);
-  font-size: var(--t-label);
-  color: var(--ink-muted);
+  gap: 6px 16px;
+  padding: 10px 16px;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--rule);
   font-family: var(--font-mono);
-}
-
-.window-dots {
-  display: inline-flex;
-  gap: 6px;
-}
-
-.window-dots span {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background-color: var(--border-strong);
+  font-size: var(--t-mono);
+  color: var(--ink-muted);
 }
 
 .taskly-workspace {
@@ -721,7 +435,7 @@
 
 .taskly-calendar {
   padding: var(--s-5);
-  border-right: 1px solid var(--border-hairline);
+  border-right: 1px solid var(--rule);
   display: flex;
   flex-direction: column;
   gap: var(--s-4);
@@ -731,8 +445,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-weight: 700;
-  color: var(--ink-primary);
+  font-weight: 600;
+  color: var(--ink);
 }
 
 .cal-grid {
@@ -743,36 +457,42 @@
 }
 
 .cal-weekday {
+  font-family: var(--font-mono);
   font-size: 0.75rem;
-  font-weight: 600;
   color: var(--ink-muted);
-  padding-bottom: 6px;
+  padding-bottom: 4px;
 }
 
 .cal-day {
   min-height: 40px;
   border-radius: var(--r-sm);
   border: 1px solid transparent;
-  background-color: var(--bg-subtle);
-  color: var(--ink-secondary);
-  font-family: inherit;
-  font-size: var(--t-small);
-  font-weight: 600;
+  background-color: var(--surface);
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 500;
   cursor: pointer;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 3px;
-  transition: border-color var(--dur-fast) ease, background-color var(--dur-fast) ease;
+  transition: border-color var(--dur) var(--ease), background-color var(--dur) var(--ease);
 }
 
-.cal-day:hover {
-  border-color: var(--accent-border);
+button.cal-day {
+  color: var(--ink);
+  border-color: var(--rule);
+}
+
+button.cal-day:hover {
+  border-color: var(--accent);
 }
 
 .cal-day[aria-pressed="true"] {
   background-color: var(--accent);
+  border-color: var(--accent);
   color: var(--accent-ink);
 }
 
@@ -782,21 +502,10 @@
 }
 
 .cal-dot {
-  width: 5px;
-  height: 5px;
+  width: 4px;
+  height: 4px;
   border-radius: 50%;
-}
-
-.cal-dot--teal {
-  background-color: #0E7C66;
-}
-
-.cal-dot--amber {
-  background-color: #D97706;
-}
-
-.cal-dot--sky {
-  background-color: #0284C7;
+  background-color: var(--accent);
 }
 
 .cal-day[aria-pressed="true"] .cal-dot {
@@ -812,32 +521,38 @@
 
 .taskly-tasks-head {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   justify-content: space-between;
   gap: var(--s-3);
+  padding-bottom: var(--s-3);
+  border-bottom: 1px solid var(--rule);
+}
+
+.taskly-tasks-head .kicker {
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .task-list {
   list-style: none;
   padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: var(--s-2);
 }
 
 .task-item {
   display: flex;
   align-items: center;
   gap: var(--s-3);
-  padding: 12px 14px;
-  border-radius: var(--r-md);
-  border: 1px solid var(--border-hairline);
-  background-color: var(--bg-subtle);
+  padding-block: 12px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.task-item:last-child {
+  border-bottom: 0;
 }
 
 .task-item input[type="checkbox"] {
-  width: 18px;
-  height: 18px;
+  width: 17px;
+  height: 17px;
   accent-color: var(--accent);
   cursor: pointer;
   flex-shrink: 0;
@@ -846,7 +561,7 @@
 .task-item label {
   flex: 1;
   font-size: var(--t-small);
-  color: var(--ink-primary);
+  color: var(--ink);
   cursor: pointer;
 }
 
@@ -856,22 +571,13 @@
 }
 
 .task-badge {
+  font-family: var(--font-mono);
   font-size: 0.75rem;
-  font-weight: 600;
-  padding: 2px 8px;
-  border-radius: var(--r-pill);
-  border: 1px solid var(--border-hairline);
   color: var(--ink-muted);
 }
 
-.features-3col {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--s-5);
-}
-
 /* ==========================================================================
-   PAGINE LEGALI (Privacy Policy & EULA)
+   PAGINE LEGALI (Privacy Policy & EULA) — LETTURA TIPOGRAFICA 66ch
    ========================================================================== */
 
 .reading-progress {
@@ -879,16 +585,25 @@
   top: var(--nav-h);
   left: 0;
   width: 0;
-  height: 3px;
+  height: 2px;
   z-index: 39;
   background-color: var(--accent);
-  transition: width 80ms linear;
 }
 
-.legal-hero {
+.legal-header {
   padding-block: var(--s-7) var(--s-6);
-  border-bottom: 1px solid var(--border-hairline);
-  background-color: var(--bg-subtle);
+  border-bottom: 1px solid var(--rule);
+}
+
+.legal-meta-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  margin-top: var(--s-3);
+  font-family: var(--font-mono);
+  font-size: var(--t-mono);
+  color: var(--ink-muted);
 }
 
 .legal-toolbar {
@@ -900,42 +615,58 @@
   margin-top: var(--s-5);
 }
 
-.lang-switch {
+.doc-lang-tabs {
   display: inline-flex;
-  padding: 4px;
-  border-radius: var(--r-md);
-  border: 1px solid var(--border-hairline);
-  background-color: var(--bg-surface);
-  gap: 4px;
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--r-sm);
+  overflow: hidden;
 }
 
-.lang-btn {
+.doc-lang-btn {
   min-height: 40px;
-  padding: 0 16px;
+  padding: 0 14px;
   border: 0;
-  border-radius: var(--r-sm);
+  border-right: 1px solid var(--rule);
   background: transparent;
   color: var(--ink-muted);
   font-family: inherit;
   font-size: var(--t-small);
-  font-weight: 600;
+  font-weight: 500;
   cursor: pointer;
-  transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease;
+  transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease);
 }
 
-.lang-btn:hover {
-  color: var(--ink-primary);
+.doc-lang-btn:last-child {
+  border-right: 0;
 }
 
-.lang-btn[aria-selected="true"] {
-  background-color: var(--accent);
-  color: var(--accent-ink);
+.doc-lang-btn:hover {
+  background-color: var(--surface);
+  color: var(--ink);
+}
+
+.doc-lang-btn[aria-selected="true"] {
+  background-color: var(--ink);
+  color: var(--bg);
+}
+
+.legal-es-note {
+  margin-top: var(--s-4);
+  padding: 10px 14px;
+  border-left: 2px solid var(--accent);
+  background-color: var(--surface);
+  color: var(--ink);
+  font-size: var(--t-small);
+}
+
+.legal-es-note[hidden] {
+  display: none;
 }
 
 .legal-layout {
   display: grid;
-  grid-template-columns: 260px minmax(0, 1fr);
-  gap: var(--s-7);
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: var(--s-8);
   padding-block: var(--s-7) var(--s-9);
   align-items: start;
 }
@@ -943,15 +674,11 @@
 .toc-sidebar {
   position: sticky;
   top: calc(var(--nav-h) + 28px);
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-hairline);
-  border-radius: var(--r-lg);
-  padding: var(--s-5);
 }
 
 .toc-title {
-  font-size: var(--t-label);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: var(--t-mono);
   color: var(--ink-muted);
   margin-bottom: var(--s-3);
 }
@@ -959,34 +686,29 @@
 .toc-list {
   list-style: none;
   padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
+  border-left: 1px solid var(--rule);
 }
 
 .toc-list a {
   display: block;
-  padding: 7px 10px;
-  border-radius: var(--r-sm);
+  padding: 6px 0 6px 14px;
+  margin-left: -1px;
+  border-left: 2px solid transparent;
   text-decoration: none;
   font-size: var(--t-small);
+  line-height: 1.45;
   color: var(--ink-muted);
-  border-left: 2px solid transparent;
-  transition: color var(--dur-fast) ease, background-color var(--dur-fast) ease, border-color var(--dur-fast) ease;
+  transition: color var(--dur) var(--ease), border-color var(--dur) var(--ease);
 }
 
 .toc-list a:hover,
 .toc-list a.is-active {
-  color: var(--ink-primary);
-  background-color: var(--bg-elevated);
+  color: var(--ink);
   border-left-color: var(--accent);
 }
 
 .legal-article {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-hairline);
-  border-radius: var(--r-lg);
-  padding: clamp(24px, 4vw, 48px);
+  max-width: 66ch;
 }
 
 .legal-lang-pane[hidden] {
@@ -995,16 +717,20 @@
 
 .legal-intro {
   padding-bottom: var(--s-5);
-  margin-bottom: var(--s-6);
-  border-bottom: 1px solid var(--border-hairline);
+  margin-bottom: var(--s-5);
+  border-bottom: 1px solid var(--rule);
   display: flex;
   flex-direction: column;
   gap: var(--s-3);
 }
 
+.legal-intro p {
+  color: var(--ink);
+}
+
 .legal-section {
   padding-block: var(--s-5);
-  border-bottom: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--rule);
   display: flex;
   flex-direction: column;
   gap: var(--s-3);
@@ -1017,27 +743,25 @@
 
 .legal-section h2 {
   font-size: 1.25rem;
-  color: var(--ink-primary);
+  letter-spacing: -0.02em;
 }
 
 .legal-section h3 {
-  font-size: 1rem;
-  color: var(--ink-primary);
+  font-size: 1.02rem;
   margin-top: var(--s-2);
 }
 
 .legal-section p,
 .legal-section li {
-  max-width: 66ch;
-  line-height: 1.75;
-  color: var(--ink-secondary);
+  color: var(--ink);
+  line-height: 1.68;
 }
 
 .legal-section ul {
   padding-left: 20px;
   display: flex;
   flex-direction: column;
-  gap: var(--s-2);
+  gap: 8px;
 }
 
 .legal-section a {
@@ -1047,22 +771,65 @@
 }
 
 .legal-callout {
-  background-color: var(--bg-subtle);
-  border: 1px solid var(--border-hairline);
-  border-left: 3px solid var(--accent);
-  border-radius: var(--r-sm);
-  padding: var(--s-4);
-  font-size: var(--t-small);
+  padding: 14px 16px;
+  background-color: var(--surface);
+  border-left: 2px solid var(--accent);
+  font-size: 0.95rem;
+  color: var(--ink);
 }
 
 /* ==========================================================================
    RESPONSIVE PAGINE
    ========================================================================== */
 
-@media (max-width: 960px) {
-  .hero-grid,
-  .project-hero-grid,
-  .feature-shell,
+@media (max-width: 900px) {
+  .project-row {
+    grid-template-columns: 64px minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .project-row:hover {
+    margin-inline: 0;
+    padding-inline: 0;
+    background-color: transparent;
+  }
+
+  .project-index {
+    display: none;
+  }
+
+  .project-icon {
+    width: 64px;
+    height: 64px;
+  }
+
+  .project-actions {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: var(--s-2);
+  }
+
+  .editorial-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .editorial-col {
+    padding: var(--s-5) 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .editorial-col + .editorial-col {
+    padding-left: 0;
+  }
+
+  .editorial-col:last-child {
+    border-bottom: 0;
+  }
+
+  .legal-pair,
   .taskly-workspace,
   .legal-layout {
     grid-template-columns: 1fr;
@@ -1070,45 +837,52 @@
 
   .taskly-calendar {
     border-right: 0;
-    border-bottom: 1px solid var(--border-hairline);
+    border-bottom: 1px solid var(--rule);
   }
 
   .toc-sidebar {
     position: static;
+    padding-bottom: var(--s-5);
+    border-bottom: 1px solid var(--rule);
   }
 }
 
-@media (max-width: 768px) {
-  .projects-grid,
-  .compliance-grid,
-  .legal-attach-grid,
-  .perms-grid,
-  .features-3col {
+@media (max-width: 640px) {
+  .compliance-row {
     grid-template-columns: 1fr;
+    gap: 6px;
   }
 
-  .project-meta-strip {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-@media (max-width: 520px) {
-  .code-bar {
-    flex-direction: column;
-    align-items: stretch;
+  .compliance-action {
+    justify-content: flex-start;
+    margin-top: 4px;
   }
 
-  .copy-btn {
-    justify-content: center;
-  }
-
-  .project-identity {
+  .product-head {
     flex-direction: column;
     align-items: flex-start;
   }
 
-  .project-meta-strip {
+  .spec-strip {
     grid-template-columns: 1fr;
+    gap: var(--s-4);
+  }
+
+  .project-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .project-actions .btn {
+    width: 100%;
+  }
+
+  .doc-lang-tabs {
+    width: 100%;
+  }
+
+  .doc-lang-btn {
+    flex: 1;
   }
 }
 
@@ -1126,16 +900,12 @@
     padding-top: 0;
   }
 
-  body,
-  .legal-article {
+  body {
     background: #FFFFFF !important;
     color: #000000 !important;
-    border: 0 !important;
-    padding: 0 !important;
   }
 
-  .legal-section p,
-  .legal-section li {
-    color: #111111 !important;
+  .legal-article {
+    max-width: none;
   }
 }

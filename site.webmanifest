@@ -4,8 +4,8 @@
   "description": "Portale ufficiale di Massimo Liuzzi: giochi mobile Android (Locksmith Heist), applicazioni open source (Taskly) e documentazione legale.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0A0E17",
-  "theme_color": "#0A0E17",
+  "background_color": "#F7F6F2",
+  "theme_color": "#F7F6F2",
   "lang": "it",
   "icons": [
     {
